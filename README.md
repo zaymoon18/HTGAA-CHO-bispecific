@@ -12,6 +12,111 @@ performed. Every candidate programme is a hypothesis for future testing.
 
 ---
 
+## What this is, in plain terms
+
+**The problem.** A CHO cell that is busy growing is not in the same state as a
+CHO cell that is good at folding, assembling and secreting a complex antibody.
+The two jobs pull on the same resources. So the useful question is not "which
+single gene makes cells produce more" but "which *combination* of changes moves
+a cell into a state that balances both, and when should the cell enter it".
+
+**What this project does.** It searches that question computationally, using
+public CHO data instead of new experiments:
+
+1. A published CRISPR knockout screen says what actually happened when each of
+   186 genes was removed in CHO. That is the only causal layer here.
+2. Most genes were never tested. For those, a k-nearest-neighbour model
+   predicts the outcome from the measured outcomes of the 25 genes whose
+   expression tracks theirs across a fed-batch time course.
+3. Separately, ridge and elastic-net models learn which cell states accompany
+   good manufacturing behaviour in 295 production-culture arrays.
+4. Every two-gene combination, in every direction, is then enumerated and
+   scored on several objectives at once, and the Pareto front is computed.
+
+**What came out.** A ranked shortlist, with the top repression programme being
+*Akt1* down plus *Stk11* down, both of which were measured rather than
+predicted. The design that follows is a doxycycline-inducible circuit with two
+arms, so the repression only engages after biomass has accumulated.
+
+**What this is not.** Nothing here was built or tested at a bench. Effects are
+combined additively, so no claim of synergy or epistasis is made. Predictions
+are never presented as observations, and every claim carries the tier of
+evidence behind it.
+
+## How the repository is laid out
+
+```text
+scripts/    numbered pipeline, run in order; each writes to results/
+src/        the reusable logic the scripts import
+data/
+  raw/      third-party downloads (not tracked; script 01 fetches them)
+  processed/  the feature tables built from raw
+  metadata/   provenance: what each dataset is and how it was used
+results/
+  models/      fitted models and model-selection tables
+  predictions/ per-gene effect estimates and the state signature
+  candidates/  the ranked programmes and evidence tables
+  validation/  held-out, retrospective and baseline results
+figures/    fig01-fig09, PNG at 300 dpi and PDF
+docs/       the project write-up, the talk script, the Q&A, the slides
+```
+
+### The modules in `src/`
+
+| Module | What it holds |
+|---|---|
+| `paths.py` | every path and the single random seed |
+| `gene_mapping.py` | screen labels and array probes to hamster gene symbols |
+| `genesets.py` | the secretory, UPR and proliferation gene sets |
+| `propagation.py` | the neighbour model: co-expression, k = 25, predicted titre and collapse risk |
+| `modeling.py` | the estimators that compete, and the cross-validation that picks one |
+| `production_state.py` | turns the fitted linear models into one signed score per gene |
+| `product_objective.py` | the bispecific format penalty that sets the trade-off weight |
+| `search.py` | per-gene direction effects, the pair enumeration, the objectives |
+
+### The pipeline in `scripts/`
+
+| Script | What it does |
+|---|---|
+| `01_download_data` | fetches every dataset from its original public source |
+| `02_preprocess_data` | builds the feature tables, keeping the evidence layers separate |
+| `03_train_models` | fits the supervised models and records the selection |
+| `04_combinatorial_search` | enumerates all two-gene programmes and scores them |
+| `05_rank_candidates` | ranks them, computes the Pareto fronts, writes the shortlists |
+| `06_validate_models` | cross-molecule, retrospective and baseline validation |
+| `07_generate_figures` | the figures |
+| `08_diagnose_generalization` | where the model succeeds and where it fails |
+| `09_evidence_tiers` | splits every result by how strong its evidence is |
+| `10_gene_count_audit` | traces every gene count back to its source |
+| `11_perturbation_signal_test` | the leakage-controlled scan that chose k = 25 |
+| `12_train_perturbation_model` | fits the deployed neighbour model |
+| `13_figure_perturbation_model` | its figure |
+| `14_specification_diagnosis` | finds the step where the signal was being lost |
+| `15_provenance_audit` | proves the ranking uses the model it claims to |
+| `16_dataset_audit` | records what each dataset is and is not usable for |
+| `17_public_dataset_survey` | the datasets considered and why some were rejected |
+| `18_production_state_model` | the cell-state to manufacturing-phenotype models |
+| `19_bispecific_assembly_check` | the format-specific product-quality layer |
+| `20_figure_production_state` | its figure |
+| `21_report_candidate_programs` | the human-readable report of the shortlist |
+| `22_compare_pair_scoring` | alternative pair-scoring schemes, as a sensitivity check |
+| `23_biological_circuit_interpretation` | what the top programmes mean biologically |
+| `24_three_gene_exploration` | an exploratory extension to three genes |
+
+### Terms used throughout
+
+| Term | Meaning here |
+|---|---|
+| **titre** | final antibody concentration in the culture, as a percentage of the non-targeting control |
+| **fed-batch** | nutrients are fed during the run rather than the medium being exchanged |
+| **knockout (KO)** | the gene was removed, and the result measured; the strongest evidence here |
+| **collapse** | a knockout whose titre fell below 50% of control |
+| **programme** | one pair of genes, each with a direction, up or down |
+| **stratum** | the direction class of a pair: both down, both up, or mixed |
+| **Pareto-optimal** | no other programme beats it on every objective at once |
+| **evidence tier** | measured outranks model-predicted, which outranks observational |
+| **observational** | an association seen in expression data, with nothing perturbed |
+
 ## 1. Scientific question
 
 Growth and recombinant-protein production place different demands on a CHO
