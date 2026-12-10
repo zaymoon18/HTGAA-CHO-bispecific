@@ -1,0 +1,140 @@
+{
+  "analysis_status": "EXPLORATORY / DESIGN HYPOTHESIS",
+  "is_a_validated_result": false,
+  "model_trained_here": false,
+  "model_trained_reason": "no experimental three-way perturbation labels exist in this project, so a triple-outcome model could be neither fitted nor validated",
+  "components_reused_not_rebuilt": [
+    "Component A perturbation-aware k-NN estimator (via results/predictions/gene_direction_effects.csv)",
+    "Component C production-state model (via the same file's manufacturing_* columns)",
+    "co-expression redundancy prior (src.search.coexpression_matrix)",
+    "biological annotation tables (scripts/23, imported)"
+  ],
+  "comparable_to_two_gene_composite": false,
+  "comparability_reason": "objectives are percentile-ranked within the search population, and the triple population differs from the two-gene population",
+  "interaction_tested": false,
+  "focused_gene_set": {
+    "n_genes": 39,
+    "genes": [
+      "Akt1",
+      "Apex1",
+      "Arnt",
+      "Arrdc3",
+      "Azin1",
+      "Cacna1g",
+      "Cavin4",
+      "Cdk12",
+      "Cgnl1",
+      "Dab2",
+      "Dot1l",
+      "Dram1",
+      "Egln2",
+      "Fry",
+      "Hif1an",
+      "Hsp90aa1",
+      "Hsp90b1",
+      "Itga1",
+      "Lamp2",
+      "Mcm7",
+      "Mtdh",
+      "Mtrfr",
+      "Myc",
+      "Nfkbia",
+      "Nnmt",
+      "P4ha2",
+      "Pkmyt1",
+      "Ppp2cb",
+      "Rap1gap2",
+      "Septin10",
+      "Serpine1",
+      "Sin3a",
+      "Smad4",
+      "Sqstm1",
+      "Stk11",
+      "Stk3",
+      "Tcf7l1",
+      "Ubxn6",
+      "Uhrf2"
+    ],
+    "rule": "every gene appearing in the two-gene candidate reports that carries a module annotation; genes were NOT chosen by their own scores, which would be circular",
+    "n_excluded": 4,
+    "excluded_genes": [
+      "LOC100750381",
+      "LOC100751044",
+      "LOC100754226",
+      "LOC100770202"
+    ],
+    "exclusion_reason": "unannotated locus, contributes no module"
+  },
+  "search_size": {
+    "n_triples": 9139,
+    "n_direction_combinations_per_triple": 8,
+    "n_programmes_enumerated": 73112,
+    "full_space_not_enumerated": "the full 340-gene triple space was deliberately not enumerated"
+  },
+  "combination_rule": {
+    "single_gene_effects": "additive, as in the two-gene search; an assumption",
+    "redundancy": "pairwise co-expression over the three constituent pairs, penalty 0.5",
+    "primary_normalisation": "mean",
+    "normalisation_note": "mean over the three pairs reduces exactly to the validated pair formula at two components; sum makes the penalty grow with set size and is reported as a sensitivity only",
+    "collapse_risk": "independent events, 1 - prod(1 - p)",
+    "manufacturing_state": "mean over components carrying Component C evidence",
+    "lambda": 0.519,
+    "mu": 0.25
+  },
+  "eligibility": {
+    "mean": {
+      "all_direction_combinations": 73112,
+      "after_excluding_all_activation": 63973,
+      "after_requiring_every_grounded_down_component_non_negative": 23863,
+      "rule": "non-activation stratum; at least one down component with a finite effect estimate; every such component non-negative",
+      "difference_from_two_gene_code": "stricter: the two-gene code tested only the first down component"
+    },
+    "sum": {
+      "all_direction_combinations": 73112,
+      "after_excluding_all_activation": 63973,
+      "after_requiring_every_grounded_down_component_non_negative": 23863,
+      "rule": "non-activation stratum; at least one down component with a finite effect estimate; every such component non-negative",
+      "difference_from_two_gene_code": "stricter: the two-gene code tested only the first down component"
+    }
+  },
+  "normalisation_sensitivity_top_n_overlap": {
+    "20": 11,
+    "50": 27,
+    "100": 62
+  },
+  "n_eligible_primary": 23863,
+  "interpretation_band": 4000,
+  "relationship_class_counts_in_band": {
+    "no_clear_relationship": 2667,
+    "complementary_modules": 1245,
+    "functionally_connected_nodes": 68,
+    "same_or_closely_related_pathway": 20
+  },
+  "design_axis_coverage_in_band": {
+    "0": 449,
+    "1": 2097,
+    "2": 1318,
+    "3": 136
+  },
+  "n_presentation_circuits": 11,
+  "evidence_composition_eligible": {
+    "n_measured_components": {
+      "0": 703,
+      "1": 14800,
+      "2": 7220,
+      "3": 1140
+    },
+    "note": "the screen is a knockout screen, so only the down direction of a screened gene is ever measured; a fully measured triple is necessarily down-down-down",
+    "n_genes_with_a_measured_knockout": 21
+  },
+  "limitations": [
+    "No three-way perturbation measurement exists. Every triple score is a composition of single-gene estimates under an additive assumption.",
+    "Triple composites order triples against other triples only. They are not on the same scale as the two-gene composites and must never be presented alongside them as if they were.",
+    "The additive assumption is least safe exactly where it matters most: three perturbations in one cell are more likely to interact than two.",
+    "Module and relationship classes come from the hand-entered tables in script 23 and carry that layer's declared selection bias.",
+    "The redundancy prior is pairwise. It cannot represent a three-way overlap that is not visible in any pair.",
+    "Collapse risks are combined as independent events, which is likely to understate the risk of three simultaneous perturbations.",
+    "The free choice in extending the redundancy term matters: only 11 of the top 20 triples are shared between the mean and sum normalisations. Each selected circuit therefore carries its rank under both.",
+    "At lambda = 0.519 over half the weight sits on product support, which for most genes is a transcriptional proxy rather than a measurement. Triples containing a high-proxy observational component can therefore reach the top of this search on weak evidence; the fully measured and measured-plus-predicted categories exist to show what the ranking looks like when that is excluded."
+  ]
+}

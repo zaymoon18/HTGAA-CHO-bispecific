@@ -1,0 +1,43 @@
+phenotype,model,n_labelled_arrays,oof_spearman_grouped,oof_p_value_grouped,oof_mae_grouped,oof_r2_grouped,oof_spearman_random_split,leakage_inflation,is_baseline
+qproductivity,ridge,169,0.77661,0.0,6.74536,0.56816,0.85401,0.07741,False
+qproductivity,elasticnet,169,0.61804,0.0,9.08244,0.28737,0.84215,0.22412,False
+qproductivity,random_forest,169,0.69269,0.0,8.57839,0.39048,0.85816,0.16547,False
+qproductivity,gradient_boosting,169,0.75361,0.0,7.22811,0.50674,0.87296,0.11936,False
+qproductivity,knn,169,0.5896,0.0,9.01306,0.2937,0.85303,0.26343,False
+qproductivity,mean_baseline,169,-0.66283,0.0,12.13426,-0.13158,-0.26595,0.39689,True
+qproductivity,temperature_baseline,169,-0.20596,0.00722,12.1272,-0.11163,0.11793,0.32389,True
+titre,ridge,169,0.69544,0.0,246.59202,0.52903,0.85953,0.16409,False
+titre,elasticnet,169,0.72495,0.0,251.70465,0.49431,0.87161,0.14666,False
+titre,random_forest,169,0.47489,0.0,327.54604,0.18558,0.80053,0.32564,False
+titre,gradient_boosting,169,0.59394,0.0,299.7731,0.30798,0.80488,0.21093,False
+titre,knn,169,0.59009,0.0,272.82357,0.32512,0.93228,0.34219,False
+titre,mean_baseline,169,-0.37946,0.0,392.12704,-0.05523,-0.08495,0.29451,True
+titre,temperature_baseline,169,0.06617,0.39266,363.97162,-0.01313,0.23223,0.16605,True
+growth rate,ridge,225,0.75872,0.0,0.00627,0.57846,0.84243,0.08371,False
+growth rate,elasticnet,225,0.77356,0.0,0.00644,0.63964,0.86369,0.09012,False
+growth rate,random_forest,225,0.8221,0.0,0.0055,0.70887,0.86029,0.03818,False
+growth rate,gradient_boosting,225,0.78895,0.0,0.00591,0.65318,0.85573,0.06678,False
+growth rate,knn,225,0.76549,0.0,0.00607,0.58873,0.82965,0.06416,False
+growth rate,mean_baseline,225,-0.22833,0.00056,0.01287,-0.02506,-0.17443,0.0539,True
+growth rate,temperature_baseline,225,0.55179,0.0,0.00635,0.6101,0.64117,0.08938,True
+cell viability,ridge,237,0.48921,0.0,6.03047,0.05371,0.74925,0.26004,False
+cell viability,elasticnet,237,0.51484,0.0,6.08206,0.06237,0.72695,0.21211,False
+cell viability,random_forest,237,0.63085,0.0,5.16436,0.20002,0.79046,0.15962,False
+cell viability,gradient_boosting,237,0.58127,0.0,5.34964,0.13391,0.7355,0.15423,False
+cell viability,knn,237,0.5298,0.0,5.43583,0.04863,0.81774,0.28794,False
+cell viability,mean_baseline,237,-0.28671,1e-05,6.69318,-0.06073,-0.14681,0.13989,True
+cell viability,temperature_baseline,237,0.08011,0.21917,6.67181,-0.0514,0.2224,0.14229,True
+qammonia,ridge,145,0.64852,0.0,0.20436,0.49368,0.83516,0.18664,False
+qammonia,elasticnet,145,0.752,0.0,0.19326,0.52204,0.81329,0.0613,False
+qammonia,random_forest,145,0.78393,0.0,0.18696,0.54279,0.82644,0.04251,False
+qammonia,gradient_boosting,145,0.69608,0.0,0.21327,0.44707,0.8046,0.10852,False
+qammonia,knn,145,0.66243,0.0,0.2089,0.34631,0.79974,0.13731,False
+qammonia,mean_baseline,145,-0.19241,0.02042,0.30362,-0.02451,-0.28896,-0.09655,True
+qammonia,temperature_baseline,145,0.38875,0.0,0.22954,0.34571,0.48178,0.09303,True
+qlactate,ridge,129,0.73551,0.0,0.15161,0.5627,0.85184,0.11633,False
+qlactate,elasticnet,129,0.73541,0.0,0.15274,0.56227,0.81423,0.07883,False
+qlactate,random_forest,129,0.78346,0.0,0.13264,0.60672,0.86869,0.08523,False
+qlactate,gradient_boosting,129,0.74418,0.0,0.14187,0.54294,0.84802,0.10384,False
+qlactate,knn,129,0.73526,0.0,0.13428,0.62863,0.8754,0.14014,False
+qlactate,mean_baseline,129,-0.36565,2e-05,0.26767,-0.03592,-0.12486,0.24079,True
+qlactate,temperature_baseline,129,0.59389,0.0,0.14028,0.60542,0.61635,0.02246,True

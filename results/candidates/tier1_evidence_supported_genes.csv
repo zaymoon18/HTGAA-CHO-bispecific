@@ -1,0 +1,164 @@
+rank_within_tier,symbol,direction,evidence_support,validation_status,titer_percent_of_control,expected_titer_sd,p_collapse,product_support,secretory_support,proliferation_shift,has_measured_product_quality,selection_reasons,description
+1,Myc,down,measured_perturbation,measured_in_cho_crispr_screen,214.4828,0.0,0.0,0.606892,-0.388771,0.338081,1,in_crispr_screen,"MYC proto-oncogene, bHLH transcription factor"
+2,Stk11,down,measured_perturbation,measured_in_cho_crispr_screen,142.5287,0.0,0.0,0.582353,0.10854,0.157708,0,in_crispr_screen,serine/threonine kinase 11
+3,Smad4,down,measured_perturbation,measured_in_cho_crispr_screen,134.4828,0.0,0.0,0.173529,-0.491238,0.002426,0,in_crispr_screen,SMAD family member 4
+4,Apex1,down,measured_perturbation,measured_in_cho_crispr_screen,131.3761,0.0,0.0,0.420588,-0.107334,-0.288111,0,in_crispr_screen,apurinic/apyrimidinic endodeoxyribonuclease 1
+5,Tcf7l1,down,measured_perturbation,measured_in_cho_crispr_screen,130.6422,0.0,0.0,0.476471,-0.042529,-0.210138,0,in_crispr_screen,transcription factor 7 like 1
+6,Arnt,down,measured_perturbation,measured_in_cho_crispr_screen,128.9908,0.0,0.0,0.252941,-0.382432,0.089463,0,in_crispr_screen,aryl hydrocarbon receptor nuclear translocator
+7,Dot1l,down,measured_perturbation,measured_in_cho_crispr_screen,128.6239,0.0,0.0,0.338235,-0.236929,0.350568,0,in_crispr_screen,DOT1 like histone lysine methyltransferase
+8,Sqstm1,down,measured_perturbation,measured_in_cho_crispr_screen,128.0734,0.0,0.0,0.489706,-0.025158,0.3273,0,in_crispr_screen,sequestosome 1
+9,Ppp2cb,down,measured_perturbation,measured_in_cho_crispr_screen,126.8966,0.0,0.0,0.426471,-0.102528,-0.592255,0,in_crispr_screen,protein phosphatase 2 catalytic subunit beta
+10,Ubxn6,down,measured_perturbation,measured_in_cho_crispr_screen,119.2661,0.0,0.0,0.211765,-0.442695,0.554724,0,in_crispr_screen,UBX domain protein 6
+11,Cdk12,down,measured_perturbation,measured_in_cho_crispr_screen,116.092,0.0,0.0,0.501471,0.001488,-0.473503,0,in_crispr_screen,cyclin dependent kinase 12
+12,Lamp2,down,measured_perturbation,measured_in_cho_crispr_screen,114.6789,0.0,0.0,0.239706,-0.400932,0.316136,0,in_crispr_screen,lysosomal associated membrane protein 2
+13,Sin3a,down,measured_perturbation,measured_in_cho_crispr_screen,114.023,0.0,0.0,0.232353,-0.414872,0.163048,0,in_crispr_screen,SIN3 transcription regulator family member A
+14,LOC100770202,down,measured_perturbation,measured_in_cho_crispr_screen,113.1034,0.0,0.0,0.242647,-0.397042,0.141245,0,in_crispr_screen,neurofibromin
+15,LOC100754226,down,measured_perturbation,measured_in_cho_crispr_screen,112.6437,0.0,0.0,0.227941,-0.423556,0.688851,0,in_crispr_screen,serine-protein kinase ATM
+16,Pkmyt1,down,measured_perturbation,measured_in_cho_crispr_screen,111.1927,0.0,0.0,0.117647,-0.588411,0.013835,0,in_crispr_screen,"protein kinase, membrane associated tyrosine/threonine 1"
+17,Parp1,down,measured_perturbation,measured_in_cho_crispr_screen,109.8851,0.0,0.0,0.255882,-0.370406,-0.198346,0,in_crispr_screen,poly(ADP-ribose) polymerase 1
+18,Itgb1,down,measured_perturbation,measured_in_cho_crispr_screen,108.8073,0.0,0.0,0.275,-0.347504,0.026237,0,in_crispr_screen,integrin subunit beta 1
+19,Pik3r1,down,measured_perturbation,measured_in_cho_crispr_screen,108.7356,0.0,0.0,0.385294,-0.172314,0.084892,0,in_crispr_screen,phosphoinositide-3-kinase regulatory subunit 1
+20,Smad3,down,measured_perturbation,measured_in_cho_crispr_screen,108.7356,0.0,0.0,0.285294,-0.323326,-0.059754,0,in_crispr_screen,SMAD family member 3
+21,Hif1an,down,measured_perturbation,measured_in_cho_crispr_screen,108.2759,0.0,0.0,0.552941,0.072434,-0.268753,0,in_crispr_screen,hypoxia inducible factor 1 subunit alpha inhibitor
+22,Nf2,down,measured_perturbation,measured_in_cho_crispr_screen,107.1264,0.0,0.0,0.247059,-0.392987,0.18169,0,in_crispr_screen,"NF2, moesin-ezrin-radixin like (MERLIN) tumor suppressor"
+23,Lats2,down,measured_perturbation,measured_in_cho_crispr_screen,106.2069,0.0,0.0,0.358824,-0.217064,0.36992,0,in_crispr_screen,large tumor suppressor kinase 2
+24,Vdac1,down,measured_perturbation,measured_in_cho_crispr_screen,105.8716,0.0,0.0,0.439706,-0.080143,-0.683954,0,in_crispr_screen,voltage dependent anion channel 1
+25,Hipk2,down,measured_perturbation,measured_in_cho_crispr_screen,105.7471,0.0,0.0,0.389706,-0.16391,0.356739,0,in_crispr_screen,homeodomain interacting protein kinase 2
+26,E2f1,down,measured_perturbation,measured_in_cho_crispr_screen,105.5172,0.0,0.0,0.451471,-0.067136,-0.534568,0,in_crispr_screen,E2F transcription factor 1
+27,Bard1,down,measured_perturbation,measured_in_cho_crispr_screen,104.5977,0.0,0.0,0.167647,-0.497957,-0.086193,0,in_crispr_screen,BRCA1 associated RING domain 1
+28,Egln2,down,measured_perturbation,measured_in_cho_crispr_screen,104.5977,0.0,0.0,0.577941,0.104418,-0.470748,0,in_crispr_screen,egl-9 family hypoxia inducible factor 2
+29,Tp53,down,measured_perturbation,measured_in_cho_crispr_screen,104.1379,0.0,0.0,0.560294,0.076094,-0.483935,0,in_crispr_screen,tumor protein p53
+30,Akt1,down,measured_perturbation,measured_in_cho_crispr_screen,104.1379,0.0,0.0,0.764706,0.407603,-0.678863,0,in_crispr_screen,AKT serine/threonine kinase 1
+31,Fubp1,down,measured_perturbation,measured_in_cho_crispr_screen,103.908,0.0,0.0,0.477941,-0.04182,-0.53076,0,in_crispr_screen,far upstream element binding protein 1
+32,Palb2,down,measured_perturbation,measured_in_cho_crispr_screen,103.6782,0.0,0.0,0.125,-0.572622,0.411172,0,in_crispr_screen,partner and localizer of BRCA2
+33,Tmbim6,down,measured_perturbation,measured_in_cho_crispr_screen,103.4483,0.0,0.0,0.166176,-0.499023,0.002872,0,in_crispr_screen,transmembrane BAX inhibitor motif containing 6
+34,Pml,down,measured_perturbation,measured_in_cho_crispr_screen,102.7586,0.0,0.0,0.548529,0.063154,-0.763136,0,in_crispr_screen,PML nuclear body scaffold
+35,Cdkn1a,down,measured_perturbation,measured_in_cho_crispr_screen,102.5287,0.0,0.0,0.416176,-0.111707,-0.137423,0,in_crispr_screen,cyclin dependent kinase inhibitor 1A
+36,Hspb1,down,measured_perturbation,measured_in_cho_crispr_screen,102.2018,0.0,0.0,0.469118,-0.046382,-0.726134,0,in_crispr_screen,heat shock protein family B (small) member 1
+37,Nfkbia,down,measured_perturbation,measured_in_cho_crispr_screen,101.8391,0.0,0.0,0.630882,0.202115,0.083519,0,in_crispr_screen,NFKB inhibitor alpha
+38,Apc,down,measured_perturbation,measured_in_cho_crispr_screen,101.8391,0.0,0.0,0.269118,-0.350584,0.070373,0,in_crispr_screen,APC regulator of WNT signaling pathway
+39,Mapk3,down,measured_perturbation,measured_in_cho_crispr_screen,101.8391,0.0,0.0,0.205882,-0.449923,0.395878,0,in_crispr_screen,mitogen-activated protein kinase 3
+40,Itpr1,down,measured_perturbation,measured_in_cho_crispr_screen,101.8349,0.0,0.0,0.282353,-0.330168,0.255687,0,in_crispr_screen,"inositol 1,4,5-trisphosphate receptor type 1"
+41,Hsp90aa1,down,measured_perturbation,measured_in_cho_crispr_screen,101.6514,0.0,0.0,0.660294,0.235221,-0.760559,0,in_crispr_screen,heat shock protein 90 alpha family class A member 1
+42,Laptm4a,down,measured_perturbation,measured_in_cho_crispr_screen,101.6514,0.0,0.0,0.138235,-0.535312,-0.157151,0,in_crispr_screen,lysosomal protein transmembrane 4 alpha
+43,Usp28,down,measured_perturbation,measured_in_cho_crispr_screen,101.4679,0.0,0.0,0.110294,-0.62358,0.356421,0,in_crispr_screen,ubiquitin specific peptidase 28
+44,Eif2ak3,down,measured_perturbation,measured_in_cho_crispr_screen,101.2844,0.0,0.0,0.129412,-0.564033,0.04234,0,in_crispr_screen,eukaryotic translation initiation factor 2 alpha kinase 3
+45,Rbl2,down,measured_perturbation,measured_in_cho_crispr_screen,100.9195,0.0,0.0,0.172059,-0.493346,0.237067,0,in_crispr_screen,RB transcriptional corepressor like 2
+46,Ptch1,down,measured_perturbation,measured_in_cho_crispr_screen,100.9195,0.0,0.0,0.289706,-0.312473,0.516019,0,in_crispr_screen,patched 1
+47,Gps2,down,measured_perturbation,measured_in_cho_crispr_screen,100.4598,0.0,0.0,0.254412,-0.381778,0.12355,0,in_crispr_screen,G protein pathway suppressor 2
+48,Ets1,down,measured_perturbation,measured_in_cho_crispr_screen,100.4598,0.0,0.0,0.179412,-0.486262,0.543883,0,in_crispr_screen,"ETS proto-oncogene 1, transcription factor"
+49,Mcm7,down,measured_perturbation,measured_in_cho_crispr_screen,100.0,0.0,0.0,0.757353,0.395675,-0.743527,0,in_crispr_screen,minichromosome maintenance complex component 7
+50,Lats1,down,measured_perturbation,measured_in_cho_crispr_screen,100.0,0.0,0.0,0.357353,-0.223166,0.531764,0,in_crispr_screen,large tumor suppressor kinase 1
+51,Smpd1,down,measured_perturbation,measured_in_cho_crispr_screen,99.81651,0.0,0.0,0.230882,-0.417946,0.133283,0,in_crispr_screen,sphingomyelin phosphodiesterase 1
+52,Mapk14,down,measured_perturbation,measured_in_cho_crispr_screen,99.77011,0.0,0.0,0.261765,-0.359445,-0.265947,0,in_crispr_screen,mitogen-activated protein kinase 14
+53,Mphosph8,down,measured_perturbation,measured_in_cho_crispr_screen,99.63303,0.0,0.0,0.105882,-0.627401,0.126032,0,in_crispr_screen,M-phase phosphoprotein 8
+54,Carm1,down,measured_perturbation,measured_in_cho_crispr_screen,99.08257,0.0,0.0,0.454412,-0.060542,-0.284671,0,in_crispr_screen,coactivator associated arginine methyltransferase 1
+55,Ireb2,down,measured_perturbation,measured_in_cho_crispr_screen,99.08257,0.0,0.0,0.098529,-0.648052,-0.027381,0,in_crispr_screen,iron responsive element binding protein 2
+56,Nr3c1,down,measured_perturbation,measured_in_cho_crispr_screen,99.08046,0.0,0.0,0.283824,-0.327648,0.030518,0,in_crispr_screen,nuclear receptor subfamily 3 group C member 1
+57,LOC100764983,down,measured_perturbation,measured_in_cho_crispr_screen,99.08046,0.0,0.0,0.208824,-0.447968,-0.15733,0,in_crispr_screen,cyclin-dependent kinase inhibitor 2A
+58,Mcm4,down,measured_perturbation,measured_in_cho_crispr_screen,98.89908,0.0,0.0,0.661765,0.23546,-0.892888,0,in_crispr_screen|proliferation_module,minichromosome maintenance complex component 4
+59,Mapk1,down,measured_perturbation,measured_in_cho_crispr_screen,98.62069,0.0,0.0,0.335294,-0.237369,-0.596747,0,in_crispr_screen,mitogen-activated protein kinase 1
+60,Rbl1,down,measured_perturbation,measured_in_cho_crispr_screen,98.62069,0.0,0.0,0.076471,-0.745543,0.007431,0,in_crispr_screen,RB transcriptional corepressor like 1
+61,E2f8,down,measured_perturbation,measured_in_cho_crispr_screen,98.53211,0.0,0.0,0.564706,0.085864,-0.484294,0,in_crispr_screen,E2F transcription factor 8
+62,Jak2,down,measured_perturbation,measured_in_cho_crispr_screen,98.53211,0.0,0.0,0.108824,-0.624547,0.679459,0,in_crispr_screen,Janus kinase 2
+63,Mdm2,down,measured_perturbation,measured_in_cho_crispr_screen,98.53211,0.0,0.0,0.488235,-0.027769,-0.470553,0,in_crispr_screen,MDM2 proto-oncogene
+64,Oma1,down,measured_perturbation,measured_in_cho_crispr_screen,98.16514,0.0,0.0,0.016176,-0.87875,-0.019236,0,in_crispr_screen|secretory_upr_module,OMA1 zinc metallopeptidase
+65,Mapk7,down,measured_perturbation,measured_in_cho_crispr_screen,97.93103,0.0,0.0,0.295588,-0.304344,0.468505,0,in_crispr_screen,mitogen-activated protein kinase 7
+66,Hif1a,down,measured_perturbation,measured_in_cho_crispr_screen,97.70115,0.0,0.0,0.077941,-0.704632,-0.10035,0,in_crispr_screen,hypoxia inducible factor 1 subunit alpha
+67,Rps6ka3,down,measured_perturbation,measured_in_cho_crispr_screen,97.70115,0.0,0.0,0.104412,-0.639852,0.109663,0,in_crispr_screen,ribosomal protein S6 kinase A3
+68,Traf3,down,measured_perturbation,measured_in_cho_crispr_screen,97.61468,0.0,0.0,0.507353,0.011429,-0.250394,0,in_crispr_screen,TNF receptor associated factor 3
+69,Cdkn2d,down,measured_perturbation,measured_in_cho_crispr_screen,97.47126,0.0,0.0,0.155882,-0.509394,-0.107515,0,in_crispr_screen,cyclin dependent kinase inhibitor 2D
+70,Camk1,down,measured_perturbation,measured_in_cho_crispr_screen,97.47126,0.0,0.0,0.266176,-0.357041,0.461733,0,in_crispr_screen,calcium/calmodulin dependent protein kinase I
+71,Epha2,down,measured_perturbation,measured_in_cho_crispr_screen,96.78161,0.0,0.0,0.3,-0.295874,0.289982,0,in_crispr_screen,EPH receptor A2
+72,Rps6ka5,down,measured_perturbation,measured_in_cho_crispr_screen,96.78161,0.0,0.0,0.145588,-0.521498,0.187427,0,in_crispr_screen,ribosomal protein S6 kinase A5
+73,Bnip3,down,measured_perturbation,measured_in_cho_crispr_screen,96.55172,0.0,0.0,0.433824,-0.0908,-0.578914,0,in_crispr_screen,BCL2 interacting protein 3
+74,Ap4s1,down,measured_perturbation,measured_in_cho_crispr_screen,96.51376,0.0,0.0,0.861765,0.535236,-0.474925,0,in_crispr_screen,adaptor related protein complex 4 subunit sigma 1
+75,Htatip2,down,measured_perturbation,measured_in_cho_crispr_screen,96.32184,0.0,0.0,0.398529,-0.150152,0.184211,0,in_crispr_screen,HIV-1 Tat interactive protein 2
+76,Atr,down,measured_perturbation,measured_in_cho_crispr_screen,96.32184,0.0,0.0,0.123529,-0.572812,-0.118075,0,in_crispr_screen,ATR serine/threonine kinase
+77,Chek2,down,measured_perturbation,measured_in_cho_crispr_screen,96.32184,0.0,0.0,0.217647,-0.435883,0.298455,0,in_crispr_screen,checkpoint kinase 2
+78,Gsk3b,down,measured_perturbation,measured_in_cho_crispr_screen,96.32184,0.0,0.0,0.164706,-0.499143,0.058763,0,in_crispr_screen,glycogen synthase kinase 3 beta
+79,Bid,down,measured_perturbation,measured_in_cho_crispr_screen,96.14679,0.0,0.0,0.272059,-0.349625,-0.103673,0,in_crispr_screen,BH3 interacting domain death agonist
+80,Ctnnb1,down,measured_perturbation,measured_in_cho_crispr_screen,95.86207,0.0,0.0,0.688235,0.271877,-0.586434,0,in_crispr_screen,catenin beta 1
+81,Rasa1,down,measured_perturbation,measured_in_cho_crispr_screen,95.86207,0.0,0.0,0.133824,-0.546435,0.396937,0,in_crispr_screen,RAS p21 protein activator 1
+82,LOC100771923,down,measured_perturbation,measured_in_cho_crispr_screen,95.77982,0.0,0.0,0.111765,-0.60892,0.34679,0,in_crispr_screen,laminin subunit alpha-2
+83,Acin1,down,measured_perturbation,measured_in_cho_crispr_screen,95.77982,0.0,0.0,0.377941,-0.192854,-0.422124,0,in_crispr_screen,apoptotic chromatin condensation inducer 1
+84,Lamp1,down,measured_perturbation,measured_in_cho_crispr_screen,95.22936,0.0,0.0,0.342647,-0.235145,-0.278169,0,in_crispr_screen,lysosomal associated membrane protein 1
+85,Slc16a1,down,measured_perturbation,measured_in_cho_crispr_screen,95.04587,0.0,0.0,0.411765,-0.118319,-0.01656,0,in_crispr_screen,solute carrier family 16 member 1
+86,Brca1,down,measured_perturbation,measured_in_cho_crispr_screen,94.94253,0.0,0.0,0.466176,-0.049,-0.004547,0,in_crispr_screen,BRCA1 DNA repair associated
+87,Tfg,down,measured_perturbation,measured_in_cho_crispr_screen,94.86239,0.0,0.0,0.392647,-0.156411,-0.039236,0,in_crispr_screen,trafficking from ER to golgi regulator
+88,Pbrm1,down,measured_perturbation,measured_in_cho_crispr_screen,94.48276,0.0,0.0,0.375,-0.193639,-0.22932,0,in_crispr_screen,polybromo 1
+89,Akr1b1,down,measured_perturbation,measured_in_cho_crispr_screen,94.31193,0.0,0.0,0.397059,-0.151625,0.044411,0,in_crispr_screen,aldo-keto reductase family 1 member B
+90,Mlkl,down,measured_perturbation,measured_in_cho_crispr_screen,94.31193,0.0,0.0,0.572059,0.095853,-0.091502,0,in_crispr_screen,mixed lineage kinase domain like pseudokinase
+91,Eif2ak1,down,measured_perturbation,measured_in_cho_crispr_screen,94.31193,0.0,0.0,0.555882,0.073487,-0.735015,0,in_crispr_screen,eukaryotic translation initiation factor 2 alpha kinase 1
+92,Cdkn1b,down,measured_perturbation,measured_in_cho_crispr_screen,94.02299,0.0,0.0,0.430882,-0.093485,-0.494681,0,in_crispr_screen,cyclin dependent kinase inhibitor 1B
+93,Bap1,down,measured_perturbation,measured_in_cho_crispr_screen,94.02299,0.0,0.0,0.813235,0.464323,-0.386248,0,in_crispr_screen,BRCA1 associated deubiquitinase 1
+94,Eef2k,down,measured_perturbation,measured_in_cho_crispr_screen,94.02299,0.0,0.0,0.483824,-0.033945,0.184113,0,in_crispr_screen,eukaryotic elongation factor 2 kinase
+95,Pgam5,down,measured_perturbation,measured_in_cho_crispr_screen,93.57798,0.0,0.0,0.277941,-0.346292,-0.215052,0,in_crispr_screen,"PGAM family member 5, mitochondrial serine/threonine protein phosphatase"
+96,Arhgap35,down,measured_perturbation,measured_in_cho_crispr_screen,93.3945,0.0,0.0,0.495588,-0.009433,0.331721,0,in_crispr_screen,Rho GTPase activating protein 35
+97,Aebp2,down,measured_perturbation,measured_in_cho_crispr_screen,93.3945,0.0,0.0,0.4,-0.148711,-0.090137,0,in_crispr_screen,AE binding protein 2
+98,Cdkn2c,down,measured_perturbation,measured_in_cho_crispr_screen,93.33333,0.0,0.0,0.516176,0.030742,-0.691171,0,in_crispr_screen,cyclin dependent kinase inhibitor 2C
+99,Ddit4,down,measured_perturbation,measured_in_cho_crispr_screen,92.84404,0.0,0.0,0.355882,-0.224016,0.518477,0,in_crispr_screen,DNA damage inducible transcript 4
+100,Adam10,down,measured_perturbation,measured_in_cho_crispr_screen,92.84404,0.0,0.0,0.263235,-0.359236,-0.369636,0,in_crispr_screen,ADAM metallopeptidase domain 10
+101,Ctsa,down,measured_perturbation,measured_in_cho_crispr_screen,92.66055,0.0,0.0,0.233824,-0.407947,0.118935,0,in_crispr_screen,cathepsin A
+102,Pdcd4,down,measured_perturbation,measured_in_cho_crispr_screen,92.66055,0.0,0.0,0.316176,-0.263044,0.396103,0,in_crispr_screen,programmed cell death 4
+103,Nupr1,down,measured_perturbation,measured_in_cho_crispr_screen,92.64368,0.0,0.0,0.130882,-0.563746,0.33127,0,in_crispr_screen,"nuclear protein 1, transcriptional regulator"
+104,Mapk9,down,measured_perturbation,measured_in_cho_crispr_screen,92.64368,0.0,0.0,0.161765,-0.501988,-0.068796,0,in_crispr_screen,mitogen-activated protein kinase 9
+105,App,down,measured_perturbation,measured_in_cho_crispr_screen,92.47706,0.0,0.0,0.132353,-0.548996,0.446023,0,in_crispr_screen,amyloid beta precursor protein
+106,LOC100754853,down,measured_perturbation,measured_in_cho_crispr_screen,92.11009,0.0,0.0,0.588235,0.113258,-0.349373,0,in_crispr_screen,ADP-ribosylation factor-binding protein GGA2
+107,Mxi1,down,measured_perturbation,measured_in_cho_crispr_screen,91.72414,0.0,0.0,0.257353,-0.366523,0.577577,0,in_crispr_screen,"MAX interactor 1, dimerization protein"
+108,Mapk8ip3,down,measured_perturbation,measured_in_cho_crispr_screen,91.72414,0.0,0.0,0.176471,-0.488545,0.447414,0,in_crispr_screen,mitogen-activated protein kinase 8 interacting protein 3
+109,Sirt1,down,measured_perturbation,measured_in_cho_crispr_screen,91.72414,0.0,0.0,0.636765,0.209394,-0.194578,0,in_crispr_screen,sirtuin 1
+110,Epas1,down,measured_perturbation,measured_in_cho_crispr_screen,91.55963,0.0,0.0,0.323529,-0.249529,0.251106,0,in_crispr_screen|consistent_high_vs_low_producer,endothelial PAS domain protein 1
+111,Prkag2,down,measured_perturbation,measured_in_cho_crispr_screen,91.49425,0.0,0.0,0.154412,-0.511322,0.138129,0,in_crispr_screen,protein kinase AMP-activated non-catalytic subunit gamma 2
+112,Prdx1,down,measured_perturbation,measured_in_cho_crispr_screen,90.27523,0.0,0.0,0.308824,-0.277666,-0.173171,0,in_crispr_screen,peroxiredoxin 1
+113,Tmem160,down,measured_perturbation,measured_in_cho_crispr_screen,90.09174,0.0,0.0,0.273529,-0.347806,0.16133,0,in_crispr_screen,transmembrane protein 160
+114,Relb,down,measured_perturbation,measured_in_cho_crispr_screen,89.90826,0.0,0.0,0.566176,0.08626,0.54613,0,in_crispr_screen,"RELB proto-oncogene, NF-kB subunit"
+115,E2f7,down,measured_perturbation,measured_in_cho_crispr_screen,89.88506,0.0,0.0,0.320588,-0.25134,-0.140056,0,in_crispr_screen,E2F transcription factor 7
+116,Cd164,down,measured_perturbation,measured_in_cho_crispr_screen,89.17431,0.0,0.0,0.329412,-0.243912,-0.24096,0,in_crispr_screen,CD164 molecule
+117,Vdac2,down,measured_perturbation,measured_in_cho_crispr_screen,88.25688,0.0,0.0,0.6,0.141377,-0.752812,0,in_crispr_screen,voltage dependent anion channel 2
+118,Herpud1,down,measured_perturbation,measured_in_cho_crispr_screen,88.25688,0.0,0.0,0.061765,-0.81754,-0.037304,0,in_crispr_screen|secretory_upr_module,homocysteine inducible ER protein with ubiquitin like domain 1
+119,Dele1,down,measured_perturbation,measured_in_cho_crispr_screen,87.70642,0.0,0.0,0.460294,-0.055351,0.318068,0,in_crispr_screen,DAP3 binding cell death enhancer 1
+120,Nras,down,measured_perturbation,measured_in_cho_crispr_screen,87.35632,0.0,0.0,0.2,-0.454644,-0.373928,0,in_crispr_screen,"NRAS proto-oncogene, GTPase"
+121,Foxo1,down,measured_perturbation,measured_in_cho_crispr_screen,87.35632,0.0,0.0,0.294118,-0.304964,0.165841,0,in_crispr_screen,forkhead box O1
+122,Psen1,down,measured_perturbation,measured_in_cho_crispr_screen,87.15596,0.0,0.0,0.394118,-0.155983,0.660926,0,in_crispr_screen,presenilin 1
+123,Btg1,down,measured_perturbation,measured_in_cho_crispr_screen,87.15596,0.0,0.0,0.408824,-0.125037,-0.046692,0,in_crispr_screen,BTG anti-proliferation factor 1
+124,Ddit3,down,measured_perturbation,measured_in_cho_crispr_screen,86.97248,0.0,0.0,0.097059,-0.648435,0.505377,0,in_crispr_screen|fedbatch_state_shift,DNA damage inducible transcript 3
+125,Txnip,down,measured_perturbation,measured_in_cho_crispr_screen,86.78899,0.0,0.0,0.258824,-0.363682,0.768901,0,in_crispr_screen,thioredoxin interacting protein
+126,Foxo3,down,measured_perturbation,measured_in_cho_crispr_screen,86.43678,0.0,0.0,0.472059,-0.045179,0.349908,0,in_crispr_screen,forkhead box O3
+127,Sgk1,down,measured_perturbation,measured_in_cho_crispr_screen,86.23853,0.0,0.0,0.214706,-0.438097,0.402067,0,in_crispr_screen,serum/glucocorticoid regulated kinase 1
+128,Ajuba,down,measured_perturbation,measured_in_cho_crispr_screen,85.51724,0.0,0.0,0.785294,0.436274,-0.459688,0,in_crispr_screen,ajuba LIM protein
+129,Brca2,down,measured_perturbation,measured_in_cho_crispr_screen,84.82759,0.0,0.0,0.248529,-0.390822,0.569192,0,in_crispr_screen,BRCA2 DNA repair associated
+130,Bad,down,measured_perturbation,measured_in_cho_crispr_screen,84.5977,0.0,0.0,0.617647,0.172568,-0.468139,0,in_crispr_screen,BCL2 associated agonist of cell death
+131,Atf6,down,measured_perturbation,measured_in_cho_crispr_screen,83.85321,0.0,0.0,0.192647,-0.462787,0.68035,0,in_crispr_screen,activating transcription factor 6
+132,Keap1,down,measured_perturbation,measured_in_cho_crispr_screen,83.67816,0.0,0.0,0.510294,0.022359,-0.545213,0,in_crispr_screen,kelch like ECH associated protein 1
+133,Mapk8,down,measured_perturbation,measured_in_cho_crispr_screen,83.44828,0.0,0.0,0.114706,-0.599952,0.291974,0,in_crispr_screen,mitogen-activated protein kinase 8
+134,Smad2,down,measured_perturbation,measured_in_cho_crispr_screen,83.44828,0.0,0.0,0.213235,-0.440534,0.00121,0,in_crispr_screen,SMAD family member 2
+135,Eif4ebp1,down,measured_perturbation,measured_in_cho_crispr_screen,83.21839,0.0,0.0,0.351471,-0.225937,-0.131627,0,in_crispr_screen,eukaryotic translation initiation factor 4E binding protein 1
+136,Tap2,down,measured_perturbation,measured_in_cho_crispr_screen,83.11927,0.0,0.0,0.373529,-0.199864,0.538113,0,in_crispr_screen,"transporter 2, ATP binding cassette subfamily B member"
+137,Gadd45b,down,measured_perturbation,measured_in_cho_crispr_screen,82.93578,0.0,0.0,0.201471,-0.452434,0.113389,0,in_crispr_screen,growth arrest and DNA damage inducible beta
+138,Cnot6l,down,measured_perturbation,measured_in_cho_crispr_screen,78.89908,0.0,0.0,0.210294,-0.447603,-0.019344,0,in_crispr_screen,CCR4-NOT transcription complex subunit 6 like
+139,Fbxw7,down,measured_perturbation,measured_in_cho_crispr_screen,75.17241,0.0,0.0,0.276471,-0.347203,0.360914,0,in_crispr_screen,F-box and WD repeat domain containing 7
+140,Atp6ap2,down,measured_perturbation,measured_in_cho_crispr_screen,74.49541,0.0,0.0,0.223529,-0.425333,0.012692,0,in_crispr_screen,ATPase H+ transporting accessory protein 2
+141,Egln1,down,measured_perturbation,measured_in_cho_crispr_screen,72.64368,0.0,0.0,0.497059,-0.009389,-0.389606,0,in_crispr_screen,egl-9 family hypoxia inducible factor 1
+142,Tsc2,down,measured_perturbation,measured_in_cho_crispr_screen,70.09174,0.0,0.0,0.204412,-0.450849,0.196323,0,in_crispr_screen,TSC complex subunit 2
+143,Ddx3x,down,measured_perturbation,measured_in_cho_crispr_screen,69.90826,0.0,0.0,0.457353,-0.056247,0.104193,0,in_crispr_screen,DEAD-box helicase 3 X-linked
+144,Ripk1,down,measured_perturbation,measured_in_cho_crispr_screen,68.04598,0.0,0.0,0.302941,-0.288582,0.464594,0,in_crispr_screen,receptor interacting serine/threonine kinase 1
+145,Hsp90b1,down,measured_perturbation,measured_in_cho_crispr_screen,64.22018,0.0,0.0,0.002941,-0.920443,0.094403,0,in_crispr_screen|secretory_upr_module,heat shock protein 90 beta family member 1
+146,Ern1,down,measured_perturbation,measured_in_cho_crispr_screen,57.79817,0.0,0.0,0.158824,-0.507126,0.672427,0,in_crispr_screen,endoplasmic reticulum to nucleus signaling 1
+147,Snd1,down,measured_perturbation,measured_in_cho_crispr_screen,38.89908,0.0,1.0,0.444118,-0.074363,-0.549016,0,in_crispr_screen,staphylococcal nuclease and tudor domain containing 1
+148,Vhl,down,measured_perturbation,measured_in_cho_crispr_screen,11.95402,0.0,1.0,0.195588,-0.456918,0.682163,0,in_crispr_screen,von Hippel-Lindau tumor suppressor
+149,LOC100770451,down,measured_perturbation,measured_in_cho_crispr_screen,7.356322,0.0,1.0,0.297059,-0.302691,0.537417,0,in_crispr_screen,histone lysine acetyltransferase CREBBP
+150,Rbx1,down,measured_perturbation,measured_in_cho_crispr_screen,4.367816,0.0,1.0,0.526471,0.043239,-0.421469,0,in_crispr_screen,ring-box 1
+151,Cul3,down,measured_perturbation,measured_in_cho_crispr_screen,4.137931,0.0,1.0,0.425,-0.104354,-0.091166,0,in_crispr_screen,cullin 3
+152,Wee1,down,measured_perturbation,measured_in_cho_crispr_screen,3.678161,0.0,1.0,0.492647,-0.011789,-0.358,0,in_crispr_screen,WEE1 G2 checkpoint kinase
+153,Chek1,down,measured_perturbation,measured_in_cho_crispr_screen,2.988506,0.0,1.0,0.264706,-0.35736,-0.134682,0,in_crispr_screen,checkpoint kinase 1
+154,Atf4,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.163235,-0.501773,0.414331,0,in_crispr_screen,activating transcription factor 4
+155,Hspa8,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.594118,0.129324,-0.87934,0,in_crispr_screen|proliferation_module,heat shock protein family A (Hsp70) member 8
+156,Mad2l1,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.527941,0.044213,-0.690771,0,in_crispr_screen,mitotic arrest deficient 2 like 1
+157,Rab6a,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.220588,-0.426937,0.730236,0,in_crispr_screen,"RAB6A, member RAS oncogene family"
+158,Ect2,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.632353,0.204398,-0.885183,0,in_crispr_screen|proliferation_module,epithelial cell transforming 2
+159,Slc2a1,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.245588,-0.393866,0.364077,0,in_crispr_screen,solute carrier family 2 member 1
+160,Hnrnpk,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.713235,0.316002,-0.809839,0,in_crispr_screen,heterogeneous nuclear ribonucleoprotein K
+161,Cdc20,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.741176,0.361001,-0.877559,0,in_crispr_screen|proliferation_module,cell division cycle 20
+162,Dap3,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.286765,-0.317361,-0.405052,0,in_crispr_screen,death associated protein 3
+163,Map3k7,down,measured_perturbation,measured_in_cho_crispr_screen,0.0,0.0,1.0,0.583824,0.111045,-0.535641,0,in_crispr_screen,mitogen-activated protein kinase kinase kinase 7

@@ -1,0 +1,75 @@
+{
+  "component": "C: CHO transcriptomic state -> measured manufacturing phenotype",
+  "accession": "GSE30321",
+  "platform": "GPL13791 (Affymetrix WyeHamster2a custom CHO array)",
+  "evidence_type": "OBSERVATIONAL: no gene is perturbed in this series. An association between a cell state and a manufacturing outcome is not evidence that moving the gene produces the outcome.",
+  "n_arrays": 295,
+  "n_cultures_reported_by_depositors": 121,
+  "n_genes_after_probe_collapse": 1775,
+  "n_genes_matching_project_universe": 1234,
+  "validation": {
+    "scheme": "8 contiguous folds over the deposited sample order; whole segments held out together",
+    "why": "GEO deposits no culture identifier for this series, so the 121 cultures cannot be recovered exactly. Replicate arrays of one culture are adjacent in the deposited order, so a contiguous block holds out whole cultures.",
+    "residual_leakage": "at most 7 of the 121 cultures can straddle a fold boundary",
+    "random_split_reported": "yes, as the optimistic bound; the gap between the two is the cost of splitting replicates"
+  },
+  "model_selection_rule": "highest out-of-fold Spearman under the contiguous split, chosen per phenotype among ridge, elastic net, random forest, gradient boosting and k-NN; mean and temperature-only baselines run alongside",
+  "signature_rule": "signed per-gene coefficients come from the best LINEAR model for each phenotype, because the downstream objective needs a direction and a permutation importance has none",
+  "per_phenotype": {
+    "qproductivity": {
+      "best_model_overall": "ridge",
+      "best_model_overall_oof_spearman": 0.7766087047418605,
+      "linear_model_used_for_signature": "ridge",
+      "linear_model_oof_spearman": 0.7766087047418605,
+      "linear_model_oof_mae": 6.745363839828733,
+      "n_labelled_arrays": 169,
+      "n_nonzero_coefficients": 1775
+    },
+    "titre": {
+      "best_model_overall": "elasticnet",
+      "best_model_overall_oof_spearman": 0.7249545645553821,
+      "linear_model_used_for_signature": "elasticnet",
+      "linear_model_oof_spearman": 0.7249545645553821,
+      "linear_model_oof_mae": 251.70465117197554,
+      "n_labelled_arrays": 169,
+      "n_nonzero_coefficients": 131
+    },
+    "growth rate": {
+      "best_model_overall": "random_forest",
+      "best_model_overall_oof_spearman": 0.8221046155927071,
+      "linear_model_used_for_signature": "elasticnet",
+      "linear_model_oof_spearman": 0.7735645855793121,
+      "linear_model_oof_mae": 0.006443777692806707,
+      "n_labelled_arrays": 225,
+      "n_nonzero_coefficients": 60
+    },
+    "cell viability": {
+      "best_model_overall": "random_forest",
+      "best_model_overall_oof_spearman": 0.6308462017324261,
+      "linear_model_used_for_signature": "elasticnet",
+      "linear_model_oof_spearman": 0.5148436084385152,
+      "linear_model_oof_mae": 6.082064786379876,
+      "n_labelled_arrays": 237,
+      "n_nonzero_coefficients": 177
+    },
+    "qammonia": {
+      "best_model_overall": "random_forest",
+      "best_model_overall_oof_spearman": 0.7839276463487085,
+      "linear_model_used_for_signature": "elasticnet",
+      "linear_model_oof_spearman": 0.7519955180989821,
+      "linear_model_oof_mae": 0.19326143494693915,
+      "n_labelled_arrays": 145,
+      "n_nonzero_coefficients": 74
+    },
+    "qlactate": {
+      "best_model_overall": "random_forest",
+      "best_model_overall_oof_spearman": 0.7834586241305013,
+      "linear_model_used_for_signature": "ridge",
+      "linear_model_oof_spearman": 0.7355057483919629,
+      "linear_model_oof_mae": 0.15161007911635507,
+      "n_labelled_arrays": 129,
+      "n_nonzero_coefficients": 1775
+    }
+  },
+  "myc_handling": "MYC is present on this array and was neither weighted, excluded nor consulted during model selection."
+}

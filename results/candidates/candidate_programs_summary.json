@@ -1,0 +1,35 @@
+{
+  "question": "What are the actual candidate combinatorial genetic programmes the search produced?",
+  "n_programmes_enumerated": 230520,
+  "n_in_shortlist_eligible_pool": 26016,
+  "programmes_per_evidence_combination": {
+    "OBS+PRED": 60003,
+    "OBS+OBS": 57630,
+    "MEAS+OBS": 55257,
+    "MEAS+PRED": 28851,
+    "PRED+PRED": 15576,
+    "MEAS+MEAS": 13203
+  },
+  "shortlist_composition": {
+    "MEAS+OBS": 16,
+    "MEAS+PRED": 3,
+    "MEAS+MEAS": 1
+  },
+  "best_composite_per_combination": {
+    "MEAS+MEAS": 0.987727,
+    "MEAS+OBS": 0.983977,
+    "MEAS+PRED": 0.987499,
+    "OBS+OBS": 0.970809,
+    "OBS+PRED": 0.976199,
+    "PRED+PRED": 0.970822
+  },
+  "myc_best_rank_within_stratum": 397,
+  "language": "These are candidate combinatorial genetic programmes. No interaction was tested, so none is called synergistic or epistatic.",
+  "verification_against_final_ranking": {
+    "shortlist_rows_found_in_search": 20,
+    "shortlist_rows": 20,
+    "max_abs_composite_difference": 0.0,
+    "evidence_tiers_agree_with_shortlist": true,
+    "passed": true
+  }
+}

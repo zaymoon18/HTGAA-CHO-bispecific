@@ -1,0 +1,26 @@
+{
+  "collapse_threshold_pct": 50.0,
+  "n_rows": 352,
+  "n_genes": 176,
+  "n_features": 12,
+  "features": [
+    "expr_mean_logcpm",
+    "expr_sd_logcpm",
+    "lfc_producer_vs_host",
+    "lfc_late_vs_early",
+    "corr_secretory_upr",
+    "corr_proliferation",
+    "lfc_high_vs_low_m1",
+    "lfc_high_vs_low_m2",
+    "lfc_high_vs_low_m3",
+    "lfc_high_vs_low_mean",
+    "high_vs_low_sign_consistency",
+    "is_molecule2"
+  ],
+  "cv": "GroupKFold(n_splits=10) grouped by gene",
+  "selected_classifier": "random_forest",
+  "selected_regressor": "elasticnet",
+  "regressor_beats_baseline": true,
+  "baseline_regression_mae": 9.89044222482639,
+  "seed": 20260101
+}

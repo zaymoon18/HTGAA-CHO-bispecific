@@ -1,0 +1,14 @@
+{
+  "available": true,
+  "n_genes_with_state_evidence": 1209,
+  "phenotype_weights_from_held_out_spearman": {
+    "cell_viability": 0.51484,
+    "growth_rate": 0.77356,
+    "qammonia": 0.752,
+    "qlactate": 0.73551,
+    "qproductivity": 0.77661,
+    "titre": 0.72495
+  },
+  "phenotypes_excluded_for_failing_baselines": [],
+  "evidence_type": "OBSERVATIONAL (GSE30321; no gene is perturbed)"
+}

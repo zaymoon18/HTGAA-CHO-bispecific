@@ -1,0 +1,23 @@
+symbol,titer_molecule1,titer_molecule2,has_expression_features,n_samples_expressed,reason_excluded
+Rbm38,122.524,112.6437,False,,no expression features in either dataset
+Tp73,99.2013,107.1264,True,0,expressed in only 0 of 35 samples (< 30)
+Trpv1,104.6972,106.9725,True,0,expressed in only 0 of 35 samples (< 30)
+Trpv4,102.7157,103.4483,True,0,expressed in only 0 of 35 samples (< 30)
+Tnf,0.0,103.3028,False,,no expression features in either dataset
+Egln3,105.5911,102.9885,False,,no expression features in either dataset
+Kndc1,103.5847,101.6514,False,,no expression features in either dataset
+Cd36,101.3597,98.8991,True,17,expressed in only 17 of 35 samples (< 30)
+Ripk3,99.8403,96.5517,False,,no expression features in either dataset
+Cdkn1c,109.1054,94.4828,True,0,expressed in only 0 of 35 samples (< 30)
+Rnf43,112.3003,94.023,True,0,expressed in only 0 of 35 samples (< 30)
+Agt,106.3041,92.844,True,23,expressed in only 23 of 35 samples (< 30)
+Cd68,96.0445,92.6606,True,14,expressed in only 14 of 35 samples (< 30)
+Slc16a3,95.1792,92.6606,True,0,expressed in only 0 of 35 samples (< 30)
+Ndrg1,102.843,90.8257,True,21,expressed in only 21 of 35 samples (< 30)
+Notch1,115.4952,90.5747,True,9,expressed in only 9 of 35 samples (< 30)
+Hcar1,97.6514,90.4587,False,,no expression features in either dataset
+Alox15,84.6724,88.8073,True,0,expressed in only 0 of 35 samples (< 30)
+E2f5,114.6965,88.7356,True,29,expressed in only 29 of 35 samples (< 30)
+Shroom2,99.0111,87.8899,False,,no expression features in either dataset
+Slco4a1,97.4042,87.7064,False,,no expression features in either dataset
+Hif3a,95.0556,87.156,False,,no expression features in either dataset

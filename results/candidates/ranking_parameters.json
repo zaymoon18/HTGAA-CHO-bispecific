@@ -1,0 +1,37 @@
+{
+  "lambda_from_gdpa4": 0.5193706106855168,
+  "folding_pressure_pooled_sd": 0.5193706106855168,
+  "lambda_sweep": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "redundancy_sweep": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "mu_default": 0.25,
+  "mu_sweep": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "mu_meaning": "share of the host axis given to the observational manufacturing-state model (Component C) against the perturbation-grounded titre estimate; set to zero for programmes with no state evidence rather than filled with a placeholder",
+  "n_programs": 230520,
+  "n_programs_with_state_evidence": 96876,
+  "n_pareto_optimal": 72,
+  "n_pareto_optimal_with_state_axis": 215,
+  "objectives": {
+    "host_effect": "PERTURBATIONAL: measured knockout titre where it exists, otherwise the k-NN estimate from measured neighbours (Component A)",
+    "manufacturing_state": "OBSERVATIONAL: validated GSE30321 state -> phenotype model over productivity, growth, viability and metabolic waste (Component C)",
+    "product_support": "PRODUCT LAYER: measured product quality under the Myc knockout where it exists, otherwise the transcriptional proxy, weighted by the measured GDPa4 bispecific format penalty (Component D)",
+    "viability": "one minus the combined probability that the programme abolishes production; measured for genes the screen perturbed"
+  },
+  "composite_definition": "((1-lambda)*((1-mu)*pct(host_effect) + mu*pct(state)) + lambda*pct(product_support)) * (1 - combined_collapse_risk)"
+}

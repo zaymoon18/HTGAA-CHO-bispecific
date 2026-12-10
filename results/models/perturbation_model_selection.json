@@ -1,0 +1,90 @@
+{
+  "model": "k-nearest-neighbour regression over measured knockout outcomes",
+  "k": 25,
+  "similarity": "Pearson correlation of log-CPM across the 35 fed-batch samples of GSE217637",
+  "prediction": "titre = correlation-weighted mean of the k neighbours' measured titres, on the % of control scale",
+  "collapse_risk": "weighted fraction of the k neighbours whose measured titre fell below 50.0% of control",
+  "uncertainty": "bootstrap over the neighbours of each gene",
+  "trained_on": "measured arrayed CRISPR knockout outcomes, Bauer et al. 2022, molecules 1 and 2",
+  "applies_to_untested_genes": "yes: the inputs are the gene's expression correlations, which exist for any expressed gene, and the measured outcomes of other genes",
+  "cv": "GroupKFold(n_splits=10) grouped by gene; the neighbourhood is rebuilt per fold from training genes only",
+  "out_of_fold": {
+    "molecule": 2,
+    "n_genes": 176,
+    "spearman_expected_titer": 0.18501673285742992,
+    "p_value": 0.013959801692783023,
+    "spearman_predicted_titer": 0.1858180713638922,
+    "mae": 24.35522599967544,
+    "precision_at_10": 0.2,
+    "random_at_10": 0.056818181818181816,
+    "myc_rank": 120
+  },
+  "why_not_a_richer_learner": [
+    {
+      "specification": "A  propagated feature alone, no model",
+      "note": "validated in script 11",
+      "spearman": 0.1858180713638922,
+      "p_value": 0.013544111439859657,
+      "precision_at_10": 0.2,
+      "myc_rank": 118,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  ridge on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": -0.006287425204550341,
+      "p_value": 0.9339957970957684,
+      "precision_at_10": 0.0,
+      "myc_rank": 132,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  elasticnet on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": 0.03980935223175204,
+      "p_value": 0.599878312653088,
+      "precision_at_10": 0.0,
+      "myc_rank": 142,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  random_forest on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": 0.06820733592436308,
+      "p_value": 0.36840084552485103,
+      "precision_at_10": 0.0,
+      "myc_rank": 119,
+      "n_genes": 176
+    },
+    {
+      "specification": "C  hurdle composite, augmented",
+      "note": "non-collapsed regressor x (1-P(collapse))",
+      "spearman": 0.016908462634295834,
+      "p_value": 0.8237428147540249,
+      "precision_at_10": 0.0,
+      "myc_rank": 93,
+      "n_genes": 176
+    },
+    {
+      "specification": "C' non-collapsed regressor only, augmented",
+      "note": "no collapse multiplier",
+      "spearman": -0.009701919774668541,
+      "p_value": 0.8983101164578171,
+      "precision_at_10": 0.1,
+      "myc_rank": 147,
+      "n_genes": 176
+    },
+    {
+      "specification": "D  hurdle composite, observational only",
+      "note": "the pipeline as it stood",
+      "spearman": 0.01200356650133429,
+      "p_value": 0.8743651700145997,
+      "precision_at_10": 0.0,
+      "myc_rank": 110,
+      "n_genes": 176
+    }
+  ],
+  "selection_rule": "highest out-of-fold Spearman on the full task; Myc rank was not used to select anything",
+  "myc_handling": "never used to choose k, the similarity measure, the model or any threshold; reported as an independent positive control",
+  "seed": 20260101
+}

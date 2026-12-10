@@ -1,0 +1,50 @@
+{
+  "held_out_gene_regression": {
+    "spearman": 0.2379301388413803,
+    "spearman_p": 1.6964677387875917e-05,
+    "mae": 9.625687352305965,
+    "r2": 0.0076028669311208885
+  },
+  "cross_molecule": [
+    {
+      "spearman": 0.14537474878443443,
+      "spearman_p": 0.067494390975208,
+      "mae": 11.885870612063382,
+      "r2": -0.14839999530473547,
+      "train_molecule": 1,
+      "test_molecule": 2,
+      "n_train": 161,
+      "n_test": 159
+    },
+    {
+      "spearman": 0.07619620016424335,
+      "spearman_p": 0.33671030414640063,
+      "mae": 10.498343279991959,
+      "r2": -0.2004859379067958,
+      "train_molecule": 2,
+      "test_molecule": 1,
+      "n_train": 159,
+      "n_test": 161
+    }
+  ],
+  "retrospective_leave_gene_out": {
+    "Myc": {
+      "molecule1": {
+        "n_genes": 176,
+        "predicted_rank_when_held_out": 27,
+        "observed_rank": 1,
+        "observed_normalised_titer": 172.8435,
+        "predicted_percentile": 0.8522727272727273
+      },
+      "molecule2": {
+        "n_genes": 176,
+        "predicted_rank_when_held_out": 128,
+        "observed_rank": 1,
+        "observed_normalised_titer": 214.4828,
+        "predicted_percentile": 0.27840909090909094
+      }
+    }
+  },
+  "top20_vs_random_p": 6.428602102048838e-15,
+  "note": "Every number here is a computational validation. No new laboratory experiment was performed in this project."
+}

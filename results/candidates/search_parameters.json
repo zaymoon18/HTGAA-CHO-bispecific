@@ -1,0 +1,12 @@
+{
+  "redundancy_penalty": 0.5,
+  "primary_molecule": 2,
+  "n_candidate_genes": 340,
+  "n_programs": 230520,
+  "directions": [
+    "up",
+    "down"
+  ],
+  "seed": 20260101,
+  "note": "Up-direction estimates are observational; down-direction estimates are model predictions trained on a knockout screen. The two are combined in rank space only."
+}

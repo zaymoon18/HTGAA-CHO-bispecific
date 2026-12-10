@@ -1,0 +1,8 @@
+attribute,host_axis,better_direction,n_bispecific,n_monospecific,mean_bispecific,mean_monospecific,bispecific_penalty_sd
+production_purity_sechplc_pct,assembly,higher,160,71,96.8875,96.40845070422536,-0.1067298325749403
+sehplc_pct_mono,assembly,higher,160,69,97.03857816768269,96.09812868694075,-0.12797842103302579
+purity_pct,assembly,higher,136,0,54.691409447391024,,
+acsins_delta_Lmax,assembly,lower,160,71,5.8375,7.123239436619718,-0.16498479694383106
+hihplc_normretentiontime,assembly,lower,160,69,2.9554437795398165,2.829403208296323,0.34682271179019014
+thermostability_tm1,stability,higher,160,71,65.0701875,67.5705633802817,1.533020552426645
+thermostability_tonset,stability,higher,160,71,56.81675,59.48330985915492,1.2363803998962657

@@ -1,0 +1,37 @@
+{
+  "question": "Is there additional public bispecific-specific product-quality data that can be integrated today?",
+  "answer": "No new dataset was integrated. The release already in the project is the relevant one, and it contains a format-specific assembly measurement that was being underused.",
+  "n_bispecific": 160,
+  "n_monospecific_parents": 71,
+  "bispecific_only_attributes": [
+    "purity_pct"
+  ],
+  "format_comparison_guard": "an attribute with zero monospecific measurements cannot produce a format penalty and is excluded from lambda",
+  "measured_assembly_burden": {
+    "attribute": "purity_pct",
+    "meaning": "percent of expressed material that is the intended bispecific species, by intact mass spectrometry",
+    "n_measured": 136,
+    "n_in_library": 160,
+    "median_pct_correct": 60.76007027815119,
+    "mean_pct_correct": 54.69140944739102,
+    "min_pct_correct": 4.481863113761691,
+    "max_pct_correct": 88.93945112430231,
+    "iqr_pct_correct": [
+      34.34322888031389,
+      75.87879537717558
+    ],
+    "n_below_50_pct_correct": 55,
+    "n_below_25_pct_correct": 18,
+    "median_pct_misassembled": 39.23992972184881
+  },
+  "assembly_is_distinct_axis": true,
+  "strongest_abs_spearman_with_carried_attributes": 0.341760452664485,
+  "attributes_NOT_available_anywhere_in_this_project": [
+    "glycosylation profile of the bispecific (measured only for the Myc knockout, on different molecules)",
+    "charge-variant distribution by capillary isoelectric focusing",
+    "chain-pairing stoichiometry resolved per mispaired species",
+    "any of the above measured as a function of a CHO host-gene perturbation"
+  ],
+  "limitation": "No dataset anywhere in this project measures a bispecific product-quality attribute as a function of a CHO host-gene perturbation. The product layer is therefore a preference over product properties, not a predicted consequence of a genetic change. The single exception is the Myc knockout, whose measured quality attributes are on different molecules.",
+  "external_sources_checked": 5
+}

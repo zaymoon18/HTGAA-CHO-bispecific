@@ -1,0 +1,6 @@
+GEO queries used (db=gds), re-runnable at any time:
+
+"Cricetulus griseus"[Organism] AND CRISPR
+"Cricetulus griseus"[Organism] AND (knockout OR knockdown OR siRNA OR overexpression)
+"Cricetulus griseus"[Organism] AND (productivity OR titer OR producer)
+"Cricetulus griseus"[Organism] AND (unfolded protein response OR "ER stress" OR secretory)

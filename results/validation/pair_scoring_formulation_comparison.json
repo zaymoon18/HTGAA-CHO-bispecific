@@ -1,0 +1,142 @@
+{
+  "question": "Should the pairwise programme score keep absolute co-expression as its only biological relationship term?",
+  "nothing_retrained": true,
+  "existing_outputs_untouched": true,
+  "lambda": 0.5193706106855168,
+  "mu": 0.25,
+  "redundancy_penalty": 0.5,
+  "module_prior": {
+    "complementary": 1.0,
+    "no_clear_relationship": 0.0,
+    "same_or_related": -1.0
+  },
+  "gamma_default": 0.25,
+  "formulations": {
+    "A": "penalty on |corr| (current)",
+    "B1": "penalty on max(corr, 0) - raw signed correlation",
+    "B2": "penalty on max(corr * sign(dirA) * sign(dirB), 0) - direction-aware coherence",
+    "C": "A plus a declared module-complementarity prior, weight gamma"
+  },
+  "distribution_of_relationship_terms": {
+    "n_programmes": 230520,
+    "signed_coexpression": {
+      "mean": 0.1100583670274248,
+      "min": -0.9532027477867462,
+      "max": 0.9701106393209878,
+      "fraction_negative": 0.39880270692347736
+    },
+    "direction_aware_coherence": {
+      "mean": 0.0,
+      "fraction_negative": 0.5
+    },
+    "module_pair_classes": {
+      "no_clear_relationship": 210720,
+      "complementary": 10000,
+      "same_or_related": 9800
+    },
+    "module_pair_classes_pct": {
+      "no_clear_relationship": 91.41,
+      "complementary": 4.34,
+      "same_or_related": 4.25
+    }
+  },
+  "results": {
+    "A": {
+      "shortlist_overlap_with_current": 20,
+      "spearman_of_composite_vs_current": 0.9999999999999998,
+      "myc": {
+        "best_rank_any_myc": 708,
+        "best_rank_myc_knockout": 2100,
+        "eligible_pool_size": 26016
+      },
+      "shortlist_composition": {
+        "MEAS+MEAS": 1,
+        "MEAS+OBS": 16,
+        "MEAS+PRED": 3
+      },
+      "mean_coexpression_abs_in_shortlist": 0.10046055000000001,
+      "mean_signed_coexpression_in_shortlist": -0.009328358796145967,
+      "module_classes_in_shortlist": {
+        "no_clear_relationship": 20
+      },
+      "best_composite_per_stratum": {
+        "activate_activate": 0.9708087095156711,
+        "mixed": 0.9839791960525803,
+        "repress_repress": 0.9877268414954423
+      }
+    },
+    "B1": {
+      "shortlist_overlap_with_current": 8,
+      "spearman_of_composite_vs_current": 0.9991957869642676,
+      "myc": {
+        "best_rank_any_myc": 417,
+        "best_rank_myc_knockout": 2233,
+        "eligible_pool_size": 26016
+      },
+      "shortlist_composition": {
+        "MEAS+MEAS": 1,
+        "MEAS+OBS": 16,
+        "MEAS+PRED": 3
+      },
+      "mean_coexpression_abs_in_shortlist": 0.25445790000000007,
+      "mean_signed_coexpression_in_shortlist": -0.1626220512699725,
+      "module_classes_in_shortlist": {
+        "no_clear_relationship": 20
+      },
+      "best_composite_per_stratum": {
+        "activate_activate": 0.9676061815702128,
+        "mixed": 0.9920311703493478,
+        "repress_repress": 0.9856413688806428
+      }
+    },
+    "B2": {
+      "shortlist_overlap_with_current": 10,
+      "spearman_of_composite_vs_current": 0.9981104763913293,
+      "myc": {
+        "best_rank_any_myc": 878,
+        "best_rank_myc_knockout": 1766,
+        "eligible_pool_size": 26016
+      },
+      "shortlist_composition": {
+        "MEAS+MEAS": 3,
+        "MEAS+OBS": 13,
+        "MEAS+PRED": 4
+      },
+      "mean_coexpression_abs_in_shortlist": 0.12353215000000002,
+      "mean_signed_coexpression_in_shortlist": 0.06549817641565883,
+      "module_classes_in_shortlist": {
+        "no_clear_relationship": 20
+      },
+      "best_composite_per_stratum": {
+        "activate_activate": 0.9676061815702128,
+        "mixed": 0.9750778096815453,
+        "repress_repress": 0.9856413688806428
+      }
+    },
+    "C": {
+      "shortlist_overlap_with_current": 20,
+      "spearman_of_composite_vs_current": 0.9990865498034256,
+      "myc": {
+        "best_rank_any_myc": 704,
+        "best_rank_myc_knockout": 2103,
+        "eligible_pool_size": 26016
+      },
+      "shortlist_composition": {
+        "MEAS+MEAS": 1,
+        "MEAS+OBS": 16,
+        "MEAS+PRED": 3
+      },
+      "mean_coexpression_abs_in_shortlist": 0.10046055000000001,
+      "mean_signed_coexpression_in_shortlist": -0.009328358796145967,
+      "module_classes_in_shortlist": {
+        "no_clear_relationship": 20
+      },
+      "best_composite_per_stratum": {
+        "activate_activate": 0.970700290600851,
+        "mixed": 0.9838624372212356,
+        "repress_repress": 0.9877268414954423
+      }
+    }
+  },
+  "language": "candidate combinatorial genetic programmes; no interaction term is fitted in any formulation, so none is synergistic or epistatic"
+}

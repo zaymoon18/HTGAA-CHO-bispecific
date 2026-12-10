@@ -1,0 +1,32 @@
+{
+  "molecule1": {
+    "n_genes": 176,
+    "spearman": 0.05365810721131705,
+    "spearman_p": 0.4793846569898313,
+    "mae": 26.57183878836262,
+    "precision_at_10": 0.1,
+    "precision_at_20": 0.2,
+    "precision_at_50": 0.28,
+    "random_precision_at_10": 0.056818181818181816,
+    "median_rank_shift": 48.5,
+    "myc_obs_rank": 1.0,
+    "myc_pred_rank": 108.0,
+    "myc_rank_shift": 107.0,
+    "myc_rank_shift_percentile": 86.36363636363636
+  },
+  "molecule2": {
+    "n_genes": 176,
+    "spearman": 0.01200356650133429,
+    "spearman_p": 0.8743651700145997,
+    "mae": 26.81752815135515,
+    "precision_at_10": 0.0,
+    "precision_at_20": 0.2,
+    "precision_at_50": 0.26,
+    "random_precision_at_10": 0.056818181818181816,
+    "median_rank_shift": 49.5,
+    "myc_obs_rank": 1.0,
+    "myc_pred_rank": 110.0,
+    "myc_rank_shift": 109.0,
+    "myc_rank_shift_percentile": 85.22727272727273
+  }
+}

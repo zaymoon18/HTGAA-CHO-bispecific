@@ -1,0 +1,63 @@
+{
+  "layer": "biological circuit interpretation (exploratory)",
+  "is_a_model": false,
+  "alters_numerical_ranking": false,
+  "interaction_tested": false,
+  "interaction_note": "No combinatorial perturbation measurement exists in this project, so no pair is described as synergistic or epistatic. Relationship classes describe the two genes' established cellular roles only.",
+  "source_files": [
+    "top20_candidates.csv",
+    "candidate_programs_by_evidence_combination.csv",
+    "candidate_programs_fully_measured.csv",
+    "candidate_programs_myc_benchmark.csv"
+  ],
+  "n_programs_interpreted": 65,
+  "n_genes_annotated": 39,
+  "n_genes_unannotated": 4,
+  "unannotated_genes": [
+    "LOC100750381",
+    "LOC100751044",
+    "LOC100754226",
+    "LOC100770202"
+  ],
+  "relationship_class_counts": {
+    "no_clear_relationship": 36,
+    "complementary_modules": 15,
+    "functionally_connected_different_nodes": 10,
+    "same_or_related_pathway_module": 4
+  },
+  "annotation_confidence_counts": {
+    "high": 29,
+    "moderate": 8,
+    "none": 4,
+    "low": 2
+  },
+  "modules_used": {
+    "growth_proliferation": "Growth, biosynthetic drive and cell-cycle progression",
+    "metabolism_energy": "Nutrient sensing, energy and intermediary metabolism",
+    "viability_stress": "Survival signalling and stress tolerance",
+    "er_secretory": "ER and secretory-pathway capacity",
+    "proteostasis_degradation": "Chaperones, autophagy and degradative quality control",
+    "trafficking_membrane": "Vesicular trafficking and membrane organisation",
+    "transcription_chromatin": "Transcriptional and chromatin regulation",
+    "signalling_hub": "Broad signalling hub spanning several processes",
+    "cytoskeleton_adhesion": "Cytoskeleton, adhesion and junctional organisation",
+    "dna_repair_replication": "DNA replication and repair",
+    "unannotated": "No assignable biological role"
+  },
+  "n_declared_known_links": 23,
+  "n_declared_complementary_module_pairs": 9,
+  "evidence_level_contract": {
+    "measured_*": "experimentally measured perturbation outcome",
+    "pred_*": "model-predicted effect",
+    "data_*": "computed from transcriptomic data in this project (observational)",
+    "bio_*": "biological interpretation, hand-assigned from literature"
+  },
+  "limitations": [
+    "Module and pathway assignments are hand-entered literature statements, not the output of a pathway-enrichment analysis. No curated pathway resource exists for Cricetulus griseus, which is why this layer is declared rather than computed.",
+    "Relationship classes depend on the declared axis, module and known-link tables above; a different declaration would give different classes.",
+    "Four candidate genes are unannotated LOC loci and receive no biological role.",
+    "Complementary module pairings are a manufacturing design rationale. They are not evidence that a two-gene programme will outperform either single perturbation.",
+    "The known-link table was assembled by hand while inspecting which pairs appear in the candidate reports, so pairs near the top of the ranking received more attention than pairs further down. The class counts in this file are therefore NOT an unbiased enrichment statistic and must not be read as evidence that high-ranking programmes are more biologically coherent than low-ranking ones."
+  ],
+  "known_link_table_assembly": "Hand-entered from established molecular biology. A link was recorded only where a specific, documented molecular relationship could be stated, with its confidence. Absence of a link means none was declared here, not that none exists."
+}

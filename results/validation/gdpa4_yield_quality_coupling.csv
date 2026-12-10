@@ -1,0 +1,8 @@
+attribute,host_axis,n,spearman_vs_yield,p_value,interpretation_sign
+production_purity_sechplc_pct,assembly,160,0.2582472491209108,0.000976899427104686,higher is better
+sehplc_pct_mono,assembly,160,0.08148438739921728,0.305680359488098,higher is better
+purity_pct,assembly,136,0.23386722613116834,0.006138845421890094,higher is better
+acsins_delta_Lmax,assembly,160,0.03276521550941797,0.6808439826574029,lower is better
+hihplc_normretentiontime,assembly,160,-0.007762578482892695,0.922391829725672,lower is better
+thermostability_tm1,stability,160,0.09096415945025564,0.2526371396997895,higher is better
+thermostability_tonset,stability,160,0.09708426387753195,0.22197693564859272,higher is better

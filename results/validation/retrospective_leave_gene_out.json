@@ -1,0 +1,18 @@
+{
+  "Myc": {
+    "molecule1": {
+      "n_genes": 176,
+      "predicted_rank_when_held_out": 27,
+      "observed_rank": 1,
+      "observed_normalised_titer": 172.8435,
+      "predicted_percentile": 0.8522727272727273
+    },
+    "molecule2": {
+      "n_genes": 176,
+      "predicted_rank_when_held_out": 128,
+      "observed_rank": 1,
+      "observed_normalised_titer": 214.4828,
+      "predicted_percentile": 0.27840909090909094
+    }
+  }
+}

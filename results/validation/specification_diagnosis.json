@@ -1,0 +1,71 @@
+{
+  "question": "At which step is the validated propagation signal lost?",
+  "specifications": [
+    {
+      "specification": "A  propagated feature alone, no model",
+      "note": "validated in script 11",
+      "spearman": 0.1858180713638922,
+      "p_value": 0.013544111439859657,
+      "precision_at_10": 0.2,
+      "myc_rank": 118,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  ridge on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": -0.006287425204550341,
+      "p_value": 0.9339957970957684,
+      "precision_at_10": 0.0,
+      "myc_rank": 132,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  elasticnet on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": 0.03980935223175204,
+      "p_value": 0.599878312653088,
+      "precision_at_10": 0.0,
+      "myc_rank": 142,
+      "n_genes": 176
+    },
+    {
+      "specification": "B  random_forest on augmented, direct titre",
+      "note": "regressor fitted on all rows",
+      "spearman": 0.06820733592436308,
+      "p_value": 0.36840084552485103,
+      "precision_at_10": 0.0,
+      "myc_rank": 119,
+      "n_genes": 176
+    },
+    {
+      "specification": "C  hurdle composite, augmented",
+      "note": "non-collapsed regressor x (1-P(collapse))",
+      "spearman": 0.016908462634295834,
+      "p_value": 0.8237428147540249,
+      "precision_at_10": 0.0,
+      "myc_rank": 93,
+      "n_genes": 176
+    },
+    {
+      "specification": "C' non-collapsed regressor only, augmented",
+      "note": "no collapse multiplier",
+      "spearman": -0.009701919774668541,
+      "p_value": 0.8983101164578171,
+      "precision_at_10": 0.1,
+      "myc_rank": 147,
+      "n_genes": 176
+    },
+    {
+      "specification": "D  hurdle composite, observational only",
+      "note": "the pipeline as it stood",
+      "spearman": 0.01200356650133429,
+      "p_value": 0.8743651700145997,
+      "precision_at_10": 0.0,
+      "myc_rank": 110,
+      "n_genes": 176
+    }
+  ],
+  "best_specification": "A  propagated feature alone, no model",
+  "best_spearman": 0.1858180713638922,
+  "selection_rule": "highest out-of-fold Spearman on the full task; Myc rank was not used to select anything"
+}

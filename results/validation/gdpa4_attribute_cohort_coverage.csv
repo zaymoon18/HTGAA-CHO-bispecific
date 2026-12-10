@@ -1,0 +1,14 @@
+attribute,n_bispecific_measured,n_monospecific_measured,cohort,usable_for_format_comparison,usable_within_bispecific_cohort
+purity_pct,136,0,bispecific_only,False,True
+sehplc_pct_mono,160,69,both_formats,True,True
+production_purity_sechplc_pct,160,71,both_formats,True,True
+production_purity_sdspage_pct,160,71,both_formats,True,True
+acsins_delta_Lmax,160,71,both_formats,True,True
+hihplc_normretentiontime,160,69,both_formats,True,True
+hachplc_retentiontime,159,69,both_formats,True,True
+thermostability_tm1,160,71,both_formats,True,True
+thermostability_tonset,160,71,both_formats,True,True
+pr_score_norm,159,71,both_formats,True,True
+bvp_score_norm,152,67,both_formats,True,True
+production_amount_mg,160,71,both_formats,True,True
+production_concentration_mg_ml,160,71,both_formats,True,True

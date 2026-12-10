@@ -1,0 +1,26 @@
+# Third-party source data. Not redistributed here: Bauer et al. supplementary
+# tables are CC BY-NC-ND, and the GEO series are large. Fetch them with
+# scripts/01_download_data.py before running the pipeline.
+data/raw/
+
+# Large regenerable outputs. Rebuilt by scripts 04 and 05.
+results/models/*.joblib
+results/candidates/all_candidate_programs.csv
+results/candidates/pair_scoring_relationship_terms.csv
+results/candidates/triple_programs_scored.csv
+
+# Superseded slide drafts
+docs/HTGAA2026_Almeyda_FinalProject_2.pptx
+docs/HTGAA2026_Almeyda_FinalProject_v2.pptx
+docs/preview/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,61 @@
+{
+  "question": "Is the final ranking produced by the perturbation-aware model rather than by the earlier observational one?",
+  "model_in_use": "k-nearest-neighbour regression over measured knockout outcomes",
+  "k": 25,
+  "out_of_fold_spearman": 0.18501673285742992,
+  "checks": [
+    {
+      "check": "1. extrapolated titres equal the k-NN perturbation model",
+      "n_genes_compared": 177,
+      "max_absolute_difference": 0.0,
+      "passed": true,
+      "meaning": "the numbers in the effects table were produced by the perturbation-aware model recomputed here from the raw screen"
+    },
+    {
+      "check": "2. extrapolated titres do NOT equal the old observational model",
+      "max_absolute_difference_to_old_model": 48.79717011278293,
+      "old_model_still_matches": false,
+      "passed": true,
+      "meaning": "a falsification test: if the pipeline had silently kept the observational predictions this difference would be zero"
+    },
+    {
+      "check": "3. shortlist effect values match the current effects table",
+      "n_shortlist_rows": 20,
+      "mismatches": 0,
+      "passed": true,
+      "meaning": "the ranking was computed from this effects table, not from a cached earlier one"
+    },
+    {
+      "check": "3b. measured outcomes were not overwritten by predictions",
+      "n_measured_gene_direction_rows": 326,
+      "titres_differing_from_the_screen": 0,
+      "collapse_flags_not_matching_the_measurement": 0,
+      "passed": true,
+      "meaning": "where a knockout was actually performed, both the effect and the risk come from the measurement"
+    },
+    {
+      "check": "3c. manufacturing-state objective comes from Component C",
+      "n_genes_with_state_evidence": 1209,
+      "n_pool_gene_directions_carrying_it": 81,
+      "max_abs_difference_from_recomputation": 0.0,
+      "coverage_matches_recomputation": true,
+      "phenotype_weights": {
+        "cell_viability": 0.51484,
+        "growth_rate": 0.77356,
+        "qammonia": 0.752,
+        "qlactate": 0.73551,
+        "qproductivity": 0.77661,
+        "titre": 0.72495
+      },
+      "passed": true,
+      "meaning": "the fourth objective carries the validated GSE30321 signature, not the marker module it replaced"
+    },
+    {
+      "check": "4. no ranking output predates what it derives from",
+      "stale_files": [],
+      "passed": true,
+      "meaning": "every downstream artefact was regenerated after the rebuild"
+    }
+  ],
+  "all_checks_passed": true
+}

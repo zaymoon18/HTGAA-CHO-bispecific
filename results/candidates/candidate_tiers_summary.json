@@ -1,0 +1,30 @@
+{
+  "tier1_evidence_supported": {
+    "n_genes": 163,
+    "n_above_control": 48,
+    "best_gene": "Myc",
+    "best_titer_percent_of_control": 214.4828,
+    "evidence": "directly measured arrayed CRISPR knockout in CHO"
+  },
+  "tier2_model_predicted": {
+    "n_genes": 177,
+    "n_exceeding_control": 2,
+    "n_exceeding_control_with_95ci": 0,
+    "max_predicted_titer_percent_of_control": 100.78038792260544,
+    "median_predicted_titer_percent_of_control": 72.2417671938972,
+    "validation_status": "unvalidated_model_extrapolation"
+  },
+  "tier3_combinatorial": {
+    "evidence_supported": 20,
+    "model_predicted": 20,
+    "observational_only": 20,
+    "measured_plus_extrapolated": 20
+  },
+  "finished_shortlist": {
+    "file": "top20_candidates.csv",
+    "fraction_evidence_supported": 1.0,
+    "note": "retained exactly as validated; the tier-labelled copy adds columns only"
+  },
+  "extrapolation_to_untested_genes_defensible": false,
+  "why": "The formulation that transfers across product contexts takes a measured knockout effect as its input (Spearman +0.348, p=1.2e-6, precision@10=0.50, Myc recovered at rank 1 of 185). That input does not exist for a gene nobody has perturbed, so that model cannot score one. The only formulation that can score an untested gene uses observational expression features, and it does not predict measured perturbation effects (Spearman +0.012, p=0.87, precision@10=0.00). Its extrapolations are also compressed towards the mean: 2 of 177 untested genes have a point estimate above control and 0 have a 95% interval clear of it. Tier 2 is therefore reported as an unvalidated ranking, not as discovery, and the shortlist is not padded with it."
+}

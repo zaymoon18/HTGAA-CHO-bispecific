@@ -1,0 +1,12 @@
+step,n_genes,note
+"Bauer screen, rows in Table S1",187,1 control row + 186 perturbed target rows
+"Bauer screen, perturbed targets",186,control row removed
+"Bauer screen, targets mapped to a hamster symbol",185,"1 label (AP1) is a dimeric TF family, not a single gene: unmappable"
+Bauer screen targets with titres in both molecules,185,no missing titres in the screen
+Expression feature universe (GSE217637 + GSE326386),16743,genes detected after the counts-per-million expression filter
+Screen genes that also have expression features,176,"INTERSECTION; this is the supervised training set (176 genes, 352 gene x molecule rows)"
+Screen genes with no expression features,9,"not detected in either expression dataset, so no features exist"
+Screen genes passing the pool expression filter,163,requires protein-coding and expressed in >= 30 of 35 samples
+TIER 1: measured genes in the candidate pool,163,screened AND passed the pool filter
+TIER 2: pool genes never perturbed in the screen,177,selected on expression evidence only; zero overlap with the screen
+Candidate pool total (tier 1 + tier 2),340,UNION of the two tiers; this is NOT the original gene count

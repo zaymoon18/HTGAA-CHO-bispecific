@@ -1,0 +1,178 @@
+rank_within_tier,symbol,direction,evidence_support,validation_status,titer_percent_of_control,expected_titer_sd,p_collapse,product_support,secretory_support,proliferation_shift,has_measured_product_quality,selection_reasons,description,titer_lower_95,exceeds_control,exceeds_control_with_95ci
+1,Rap1gap2,down,model_extrapolation,unvalidated_model_extrapolation,100.780388,2.860177,0.0,0.388235,-0.165425,-0.155097,0,consistent_high_vs_low_producer,RAP1 GTPase activating protein 2,95.174441,1,0
+2,Adgrl2,down,model_extrapolation,unvalidated_model_extrapolation,100.430354,6.573421,0.036493,0.414706,-0.112489,0.019337,0,consistent_high_vs_low_producer,adhesion G protein-coupled receptor L2,87.546448,1,0
+3,Itga7,down,model_extrapolation,unvalidated_model_extrapolation,99.631026,3.108945,0.0,0.270588,-0.349681,0.204177,0,fedbatch_state_shift,integrin subunit alpha 7,93.537493,0,0
+4,Cavin4,down,model_extrapolation,unvalidated_model_extrapolation,99.538003,2.075701,0.0,0.542647,0.055497,-0.327892,0,consistent_high_vs_low_producer,caveolae associated protein 4,95.469629,0,0
+5,Azin1,down,model_extrapolation,unvalidated_model_extrapolation,99.205661,6.963304,0.039325,0.620588,0.180273,-0.214881,0,consistent_high_vs_low_producer,antizyme inhibitor 1,85.557585,0,0
+6,Slc26a2,down,model_extrapolation,unvalidated_model_extrapolation,99.142507,2.867276,0.0,0.119118,-0.584571,0.202709,0,consistent_high_vs_low_producer,solute carrier family 26 member 2,93.522647,0,0
+7,Mtdh,down,model_extrapolation,unvalidated_model_extrapolation,98.739484,2.158128,0.0,0.691176,0.274705,0.017043,0,consistent_high_vs_low_producer,metadherin,94.509553,0,0
+8,Stk3,down,model_extrapolation,unvalidated_model_extrapolation,98.021697,2.785215,0.0,0.177941,-0.486556,-0.161025,0,consistent_high_vs_low_producer,serine/threonine kinase 3,92.562674,0,0
+9,LOC100759179,down,model_extrapolation,unvalidated_model_extrapolation,97.904129,3.031062,0.0,0.189706,-0.464047,0.292026,0,fedbatch_state_shift,contactin-1,91.963248,0,0
+10,Pcyt1b,down,model_extrapolation,unvalidated_model_extrapolation,97.4656,4.33584,0.037851,0.292647,-0.305887,0.38646,0,consistent_high_vs_low_producer,"phosphate cytidylyltransferase 1B, choline",88.967353,0,0
+11,Pdia3,down,model_extrapolation,unvalidated_model_extrapolation,96.811737,2.236555,0.0,0.042647,-0.831583,-0.235756,0,secretory_upr_module,protein disulfide isomerase family A member 3,92.428089,0,0
+12,Prrc1,down,model_extrapolation,unvalidated_model_extrapolation,96.607895,2.768529,0.0,0.060294,-0.818861,0.163809,0,secretory_upr_module,proline rich coiled-coil 1,91.181578,0,0
+13,Crot,down,model_extrapolation,unvalidated_model_extrapolation,96.55906,2.465508,0.0,0.011765,-0.886667,0.216929,0,secretory_upr_module,carnitine O-octanoyltransferase,91.726664,0,0
+14,Dnajb11,down,model_extrapolation,unvalidated_model_extrapolation,96.46584,2.348951,0.0,0.020588,-0.845038,0.065488,0,secretory_upr_module,DnaJ heat shock protein family (Hsp40) member B11,91.861897,0,0
+15,Calr,down,model_extrapolation,unvalidated_model_extrapolation,96.333452,2.324748,0.0,0.005882,-0.916361,0.140455,0,secretory_upr_module,calreticulin,91.776946,0,0
+16,Creld1,down,model_extrapolation,unvalidated_model_extrapolation,96.054323,2.70304,0.0,0.066176,-0.814697,0.177165,0,secretory_upr_module,CRELD disulfide isomerase 1,90.756365,0,0
+17,C3,down,model_extrapolation,unvalidated_model_extrapolation,96.030095,7.145586,0.043231,0.354412,-0.224291,0.058238,0,fedbatch_state_shift,complement C3,82.024747,0,0
+18,Nudcd1,down,model_extrapolation,unvalidated_model_extrapolation,95.74332,6.100322,0.038831,0.238235,-0.404764,-0.198015,0,consistent_high_vs_low_producer,NudC domain containing 1,83.786689,0,0
+19,Ccdc138,down,model_extrapolation,unvalidated_model_extrapolation,95.568013,2.435952,0.0,0.055882,-0.82185,0.325868,0,secretory_upr_module,coiled-coil domain containing 138,90.793547,0,0
+20,Hcfc1r1,down,model_extrapolation,unvalidated_model_extrapolation,95.53637,2.369146,0.0,0.039706,-0.836458,0.098194,0,secretory_upr_module,host cell factor C1 regulator 1,90.892843,0,0
+21,Uhrf2,down,model_extrapolation,unvalidated_model_extrapolation,95.457673,2.858726,0.0,0.048529,-0.828296,0.23423,0,secretory_upr_module,ubiquitin like with PHD and ring finger domains 2,89.854571,0,0
+22,Ppp1r12b,down,model_extrapolation,unvalidated_model_extrapolation,95.386655,3.620191,0.029932,0.317647,-0.257745,-0.334467,0,consistent_high_vs_low_producer,protein phosphatase 1 regulatory subunit 12B,88.29108,0,0
+23,Rnase4,down,model_extrapolation,unvalidated_model_extrapolation,95.304962,2.782021,0.0,0.075,-0.762435,0.021477,0,fedbatch_state_shift,ribonuclease A family member 4,89.8522,0,0
+24,Slc33a1,down,model_extrapolation,unvalidated_model_extrapolation,95.134687,2.314903,0.0,0.014706,-0.880157,-0.013772,0,secretory_upr_module,solute carrier family 33 member 1,90.597478,0,0
+25,Cilk1,down,model_extrapolation,unvalidated_model_extrapolation,95.065096,2.495634,0.0,0.064706,-0.814731,-0.127346,0,secretory_upr_module,ciliogenesis associated kinase 1,90.173652,0,0
+26,Glb1,down,model_extrapolation,unvalidated_model_extrapolation,94.954203,2.069139,0.0,0.013235,-0.88507,0.262534,0,secretory_upr_module,galactosidase beta 1,90.898691,0,0
+27,Septin10,down,model_extrapolation,unvalidated_model_extrapolation,94.928178,2.94219,0.0,0.029412,-0.840171,0.024688,0,secretory_upr_module,septin 10,89.161485,0,0
+28,Tspan11,down,model_extrapolation,unvalidated_model_extrapolation,94.822174,4.450234,0.03352,0.360294,-0.216591,-0.181339,0,consistent_high_vs_low_producer,tetraspanin 11,86.099715,0,0
+29,Actr6,down,model_extrapolation,unvalidated_model_extrapolation,94.779767,2.695148,0.0,0.070588,-0.811362,-0.14169,0,secretory_upr_module,actin related protein 6,89.497278,0,0
+30,Pdgfra,down,model_extrapolation,unvalidated_model_extrapolation,94.588102,3.621827,0.035538,0.160294,-0.502959,0.409051,0,fedbatch_state_shift,platelet derived growth factor receptor alpha,87.48932,0,0
+31,Ogfod1,down,model_extrapolation,unvalidated_model_extrapolation,93.529904,2.204418,0.0,0.045588,-0.828624,0.305515,0,secretory_upr_module,2-oxoglutarate and iron dependent oxygenase domain containing 1,89.209245,0,0
+32,Map4k3,down,model_extrapolation,unvalidated_model_extrapolation,92.706364,2.227958,0.0,0.023529,-0.843105,0.147294,0,secretory_upr_module,mitogen-activated protein kinase kinase kinase kinase 3,88.339567,0,0
+33,Ocrl,down,model_extrapolation,unvalidated_model_extrapolation,92.41263,2.481456,0.0,0.026471,-0.841676,0.239732,0,secretory_upr_module,OCRL inositol polyphosphate-5-phosphatase,87.548976,0,0
+34,LOC100750381,down,model_extrapolation,unvalidated_model_extrapolation,91.997817,2.892062,0.0,0.085294,-0.691138,0.377819,0,fedbatch_state_shift,interferon-inducible protein AIM2,86.329376,0,0
+35,Mtrfr,down,model_extrapolation,unvalidated_model_extrapolation,91.740796,2.190786,0.0,0.032353,-0.839198,0.30039,0,secretory_upr_module,mitochondrial translation release factor in rescue,87.446856,0,0
+36,LOC100751044,down,model_extrapolation,unvalidated_model_extrapolation,91.724488,2.538371,0.0,0.022059,-0.844015,0.331533,0,secretory_upr_module,centrosome and spindle pole associated protein 1,86.74928,0,0
+37,Znf605,down,model_extrapolation,unvalidated_model_extrapolation,91.595489,4.233684,0.03734,0.092647,-0.660316,0.327064,0,fedbatch_state_shift,zinc finger protein 605,83.297469,0,0
+38,Pabpc1,down,model_extrapolation,unvalidated_model_extrapolation,91.398716,4.405916,0.042548,0.595588,0.13376,-0.019987,0,consistent_high_vs_low_producer,poly(A) binding protein cytoplasmic 1,82.763121,0,0
+39,Sdsl,down,model_extrapolation,unvalidated_model_extrapolation,90.904923,4.442582,0.043223,0.307353,-0.281587,0.515662,0,consistent_high_vs_low_producer,serine dehydratase like,82.197462,0,0
+40,Cgnl1,down,model_extrapolation,unvalidated_model_extrapolation,90.549983,4.002718,0.036027,0.652941,0.226163,-0.340854,0,consistent_high_vs_low_producer,cingulin like 1,82.704656,0,0
+41,Lgmn,down,model_extrapolation,unvalidated_model_extrapolation,89.204906,3.735596,0.038019,0.010294,-0.889342,0.423585,0,secretory_upr_module,legumain,81.883137,0,0
+42,Atp6v1c1,down,model_extrapolation,unvalidated_model_extrapolation,89.151442,7.900905,0.077242,0.144118,-0.526013,0.152824,0,consistent_high_vs_low_producer,ATPase H+ transporting V1 subunit C1,73.665668,0,0
+43,Camkmt,down,model_extrapolation,unvalidated_model_extrapolation,89.006186,3.374112,0.034188,0.047059,-0.828441,0.213395,0,secretory_upr_module,calmodulin-lysine N-methyltransferase,82.392927,0,0
+44,Hspa5,down,model_extrapolation,unvalidated_model_extrapolation,88.737764,3.60698,0.031626,0.001471,-0.932734,0.023834,0,secretory_upr_module,heat shock protein family A (Hsp70) member 5,81.668082,0,0
+45,Pdia6,down,model_extrapolation,unvalidated_model_extrapolation,88.420756,3.271728,0.032508,0.004412,-0.919215,0.04537,0,secretory_upr_module,protein disulfide isomerase family A member 6,82.008169,0,0
+46,Sccpdh,down,model_extrapolation,unvalidated_model_extrapolation,87.749697,4.047956,0.035256,0.025,-0.842548,0.261211,0,secretory_upr_module,saccharopine dehydrogenase (putative),79.815703,0,0
+47,Nthl1,down,model_extrapolation,unvalidated_model_extrapolation,87.505268,4.284765,0.039638,0.072059,-0.810389,0.193971,0,secretory_upr_module,nth like DNA glycosylase 1,79.107128,0,0
+48,Thbs1,down,model_extrapolation,unvalidated_model_extrapolation,87.45209,5.772793,0.077111,0.479412,-0.040483,0.55825,0,consistent_high_vs_low_producer,thrombospondin 1,76.137417,0,0
+49,Trafd1,down,model_extrapolation,unvalidated_model_extrapolation,87.335446,3.880611,0.035152,0.033824,-0.837758,0.011241,0,secretory_upr_module,TRAF-type zinc finger domain containing 1,79.72945,0,0
+50,Elmod3,down,model_extrapolation,unvalidated_model_extrapolation,87.206889,4.014192,0.037295,0.063235,-0.815135,0.187236,0,secretory_upr_module,ELMO domain containing 3,79.339074,0,0
+51,Ndufaf7,down,model_extrapolation,unvalidated_model_extrapolation,86.780619,4.22193,0.040374,0.019118,-0.855346,0.034477,0,secretory_upr_module,NADH:ubiquinone oxidoreductase complex assembly factor 7,78.505637,0,0
+52,LOC100753687,down,model_extrapolation,unvalidated_model_extrapolation,85.69814,3.894548,0.036199,0.058824,-0.820764,0.308478,0,secretory_upr_module,kelch domain-containing protein 1,78.064825,0,0
+53,Dram1,down,model_extrapolation,unvalidated_model_extrapolation,85.668679,4.51023,0.03733,0.017647,-0.860922,0.417365,0,secretory_upr_module,DNA damage regulated autophagy modulator 1,76.828628,0,0
+54,Setd3,down,model_extrapolation,unvalidated_model_extrapolation,85.665083,4.010231,0.037461,0.054412,-0.821982,0.272139,0,secretory_upr_module,"SET domain containing 3, actin N3(tau)-histidine methyltransferase",77.80503,0,0
+55,Rb1,down,model_extrapolation,unvalidated_model_extrapolation,85.621976,4.11223,0.037073,0.069118,-0.811559,0.267427,0,secretory_upr_module,RB transcriptional corepressor 1,77.562006,0,0
+56,Slc4a7,down,model_extrapolation,unvalidated_model_extrapolation,85.571777,4.285411,0.038564,0.102941,-0.641593,0.211441,0,fedbatch_state_shift,solute carrier family 4 member 7,77.172372,0,0
+57,Rarres2,down,model_extrapolation,unvalidated_model_extrapolation,85.426246,5.657263,0.055885,0.226471,-0.424897,-0.517559,0,consistent_high_vs_low_producer,retinoic acid receptor responder 2,74.338012,0,0
+58,Abcc5,down,model_extrapolation,unvalidated_model_extrapolation,84.787676,4.480672,0.042096,0.052941,-0.824411,0.315892,0,secretory_upr_module,ATP binding cassette subfamily C member 5,76.00556,0,0
+59,Acta2,down,model_extrapolation,unvalidated_model_extrapolation,84.068372,5.969329,0.075,0.554412,0.073161,0.568647,0,consistent_high_vs_low_producer,"actin alpha 2, smooth muscle",72.368487,0,0
+60,Gpcpd1,down,model_extrapolation,unvalidated_model_extrapolation,84.064211,3.955092,0.038371,0.036765,-0.836649,0.326294,0,secretory_upr_module,glycerophosphocholine phosphodiesterase 1,76.312231,0,0
+61,Oxr1,down,model_extrapolation,unvalidated_model_extrapolation,83.708439,5.438345,0.072171,0.345588,-0.232495,0.493612,0,consistent_high_vs_low_producer,oxidation resistance 1,73.049284,0,0
+62,Ext1,down,model_extrapolation,unvalidated_model_extrapolation,83.546343,5.824107,0.077058,0.422059,-0.10692,-0.044491,0,consistent_high_vs_low_producer,exostosin glycosyltransferase 1,72.131093,0,0
+63,Pip4k2c,down,model_extrapolation,unvalidated_model_extrapolation,83.452787,5.100798,0.072974,0.051471,-0.825948,0.3538,0,secretory_upr_module,phosphatidylinositol-5-phosphate 4-kinase type 2 gamma,73.455223,0,0
+64,Creld2,down,model_extrapolation,unvalidated_model_extrapolation,83.123135,5.100336,0.070299,0.008824,-0.902317,0.248901,0,secretory_upr_module,CRELD disulfide isomerase 2,73.126476,0,0
+65,Dab2,down,model_extrapolation,unvalidated_model_extrapolation,81.842361,5.567875,0.074397,0.083824,-0.692006,0.459266,0,consistent_high_vs_low_producer,DAB adaptor protein 2,70.929326,0,0
+66,Tfrc,down,model_extrapolation,unvalidated_model_extrapolation,81.777722,4.552498,0.072795,0.669118,0.243499,-0.298136,0,fedbatch_state_shift,transferrin receptor,72.854826,0,0
+67,Slc44a1,down,model_extrapolation,unvalidated_model_extrapolation,80.671164,5.654278,0.077853,0.057353,-0.820807,0.465789,0,secretory_upr_module,solute carrier family 44 member 1,69.588779,0,0
+68,Angpt4,down,model_extrapolation,unvalidated_model_extrapolation,80.50929,5.652454,0.07894,0.336765,-0.237108,0.084077,0,consistent_high_vs_low_producer,angiopoietin 4,69.430481,0,0
+69,Prkdc,down,model_extrapolation,unvalidated_model_extrapolation,80.415635,5.758153,0.075277,0.094118,-0.652657,0.495081,0,fedbatch_state_shift,"protein kinase, DNA-activated, catalytic subunit",69.129655,0,0
+70,C1rl,down,model_extrapolation,unvalidated_model_extrapolation,79.644324,7.382973,0.119529,0.157353,-0.508329,0.593182,0,fedbatch_state_shift,complement C1r subcomponent like,65.173697,0,0
+71,Rmc1,down,model_extrapolation,unvalidated_model_extrapolation,79.45452,4.438173,0.072919,0.007353,-0.906187,0.351425,0,secretory_upr_module,regulator of MON1-CCZ1,70.755702,0,0
+72,Arrdc3,down,model_extrapolation,unvalidated_model_extrapolation,79.208147,5.262769,0.078453,0.038235,-0.836616,0.519437,0,fedbatch_state_shift|secretory_upr_module,arrestin domain containing 3,68.893119,0,0
+73,Tcp11l1,down,model_extrapolation,unvalidated_model_extrapolation,79.162773,5.608856,0.07259,0.030882,-0.839413,0.379692,0,secretory_upr_module,t-complex 11 like 1,68.169415,0,0
+74,Itga1,down,model_extrapolation,unvalidated_model_extrapolation,78.589035,5.938635,0.113579,0.120588,-0.581232,0.544705,0,fedbatch_state_shift,integrin subunit alpha 1,66.94931,0,0
+75,Lrp1,down,model_extrapolation,unvalidated_model_extrapolation,78.04604,6.784102,0.117115,0.191176,-0.463999,0.602841,0,fedbatch_state_shift,LDL receptor related protein 1,64.7492,0,0
+76,LOC100766833,down,model_extrapolation,unvalidated_model_extrapolation,77.936333,7.470768,0.108607,0.251471,-0.385429,0.448111,0,consistent_high_vs_low_producer,cytochrome b-245 light chain,63.293627,0,0
+77,Adamts4,down,model_extrapolation,unvalidated_model_extrapolation,77.538701,6.204678,0.11948,0.175,-0.489094,0.5046,0,fedbatch_state_shift,ADAM metallopeptidase with thrombospondin type 1 motif 4,65.377532,0,0
+78,LOC100757534,down,model_extrapolation,unvalidated_model_extrapolation,77.277315,5.728182,0.110194,0.298529,-0.296501,0.420791,0,consistent_high_vs_low_producer,glutathione S-transferase P 2,66.050078,0,0
+79,Eif3e,down,model_extrapolation,unvalidated_model_extrapolation,76.976326,6.472762,0.125029,0.816176,0.470504,-0.504893,0,consistent_high_vs_low_producer,eukaryotic translation initiation factor 3 subunit E,64.289713,0,0
+80,Abhd6,down,model_extrapolation,unvalidated_model_extrapolation,76.397764,7.944047,0.125154,0.136765,-0.543337,0.554223,0,fedbatch_state_shift,"abhydrolase domain containing 6, acylglycerol lipase",60.827432,0,0
+81,Pxk,down,model_extrapolation,unvalidated_model_extrapolation,75.184971,8.501331,0.118069,0.027941,-0.841531,0.490645,0,secretory_upr_module,PX domain containing serine/threonine kinase like,58.522362,0,0
+82,Dnajb9,down,model_extrapolation,unvalidated_model_extrapolation,74.97586,6.058317,0.11884,0.041176,-0.836208,0.348005,0,secretory_upr_module,DnaJ heat shock protein family (Hsp40) member B9,63.101558,0,0
+83,Nnmt,down,model_extrapolation,unvalidated_model_extrapolation,74.093305,9.214361,0.129815,0.113235,-0.606976,0.575952,0,fedbatch_state_shift,nicotinamide N-methyltransferase,56.033157,0,0
+84,Plxnd1,down,model_extrapolation,unvalidated_model_extrapolation,73.599362,7.131145,0.116327,0.219118,-0.429477,0.477134,0,fedbatch_state_shift,plexin D1,59.622317,0,0
+85,Grk5,down,model_extrapolation,unvalidated_model_extrapolation,73.295253,6.152386,0.115844,0.325,-0.248524,0.49682,0,consistent_high_vs_low_producer,G protein-coupled receptor kinase 5,61.236577,0,0
+86,Srpx,down,model_extrapolation,unvalidated_model_extrapolation,73.127356,6.000006,0.110732,0.067647,-0.813439,0.411204,0,secretory_upr_module,sushi repeat containing protein X-linked,61.367345,0,0
+87,P4ha3,down,model_extrapolation,unvalidated_model_extrapolation,72.705989,6.359032,0.122732,0.086765,-0.690045,0.60574,0,fedbatch_state_shift,prolyl 4-hydroxylase subunit alpha 3,60.242286,0,0
+88,P4ha2,down,model_extrapolation,unvalidated_model_extrapolation,72.42468,6.272911,0.114811,0.080882,-0.699047,0.53241,0,fedbatch_state_shift,prolyl 4-hydroxylase subunit alpha 2,60.129774,0,0
+89,Kif3c,down,model_extrapolation,unvalidated_model_extrapolation,72.241767,6.530293,0.114865,0.073529,-0.809481,0.456577,0,secretory_upr_module,kinesin family member 3C,59.442393,0,0
+90,Spice1,down,model_extrapolation,unvalidated_model_extrapolation,72.20271,5.909466,0.112177,0.05,-0.828146,0.494948,0,secretory_upr_module,spindle and centriole associated protein 1,60.620156,0,0
+91,Gli1,down,model_extrapolation,unvalidated_model_extrapolation,72.163698,6.791882,0.122299,0.194118,-0.459799,0.44202,0,fedbatch_state_shift,GLI family zinc finger 1,58.851609,0,0
+92,Hyou1,down,model_extrapolation,unvalidated_model_extrapolation,71.00796,6.149895,0.118625,0.035294,-0.837291,0.455591,0,secretory_upr_module,hypoxia up-regulated 1,58.954166,0,0
+93,Ptpru,down,model_extrapolation,unvalidated_model_extrapolation,70.352288,9.097477,0.158659,0.122059,-0.577177,0.424075,0,fedbatch_state_shift,protein tyrosine phosphatase receptor type U,52.521233,0,0
+94,Kdm6a,down,model_extrapolation,unvalidated_model_extrapolation,69.895662,7.171768,0.161416,0.319118,-0.252232,0.522129,0,consistent_high_vs_low_producer,lysine demethylase 6A,55.838998,0,0
+95,Ubr5,down,model_extrapolation,unvalidated_model_extrapolation,69.246877,7.549309,0.163462,0.514706,0.028892,0.509981,0,consistent_high_vs_low_producer,ubiquitin protein ligase E3 component n-recognin 5,54.450232,0,0
+96,Rpl30,down,model_extrapolation,unvalidated_model_extrapolation,68.727663,7.16397,0.16088,0.520588,0.040314,-0.281113,0,consistent_high_vs_low_producer,ribosomal protein L30,54.686282,0,0
+97,Atg4c,down,model_extrapolation,unvalidated_model_extrapolation,68.489517,6.589067,0.152556,0.044118,-0.83061,0.437327,0,secretory_upr_module,autophagy related 4C cysteine peptidase,55.574946,0,0
+98,Stard9,down,model_extrapolation,unvalidated_model_extrapolation,68.209773,6.732385,0.165628,0.241176,-0.400644,0.546661,0,fedbatch_state_shift,StAR related lipid transfer domain containing 9,55.014298,0,0
+99,Map1b,down,model_extrapolation,unvalidated_model_extrapolation,67.234426,7.452551,0.165168,0.207353,-0.449209,0.503531,0,fedbatch_state_shift,microtubule associated protein 1B,52.627426,0,0
+100,Serpinf1,down,model_extrapolation,unvalidated_model_extrapolation,66.734791,7.00081,0.160139,0.126471,-0.569789,0.699347,0,fedbatch_state_shift,serpin family F member 1,53.013204,0,0
+101,Apba1,down,model_extrapolation,unvalidated_model_extrapolation,66.509396,7.880336,0.164567,0.182353,-0.482488,0.649774,0,fedbatch_state_shift,amyloid beta precursor protein binding family A member 1,51.063938,0,0
+102,Slc25a32,down,model_extrapolation,unvalidated_model_extrapolation,66.4227,8.911616,0.191673,0.151471,-0.512699,0.416502,0,consistent_high_vs_low_producer,solute carrier family 25 member 32,48.955932,0,0
+103,Phf21a,down,model_extrapolation,unvalidated_model_extrapolation,66.228397,7.662938,0.158004,0.1,-0.64718,0.537757,0,fedbatch_state_shift,PHD finger protein 21A,51.209038,0,0
+104,Col16a1,down,model_extrapolation,unvalidated_model_extrapolation,66.141406,6.830604,0.16632,0.148529,-0.51785,0.661568,0,fedbatch_state_shift,collagen type XVI alpha 1 chain,52.753422,0,0
+105,Zfr2,down,model_extrapolation,unvalidated_model_extrapolation,66.134206,7.909788,0.168135,0.202941,-0.452367,0.661874,0,fedbatch_state_shift,zinc finger RNA binding protein 2,50.631021,0,0
+106,Igdcc4,down,model_extrapolation,unvalidated_model_extrapolation,66.098207,7.323267,0.163301,0.152941,-0.511704,0.506374,0,fedbatch_state_shift,immunoglobulin superfamily DCC subclass member 4,51.744603,0,0
+107,Cntnap1,down,model_extrapolation,unvalidated_model_extrapolation,65.386047,7.48705,0.164206,0.107353,-0.626367,0.644592,0,fedbatch_state_shift,contactin associated protein 1,50.711429,0,0
+108,Ptprz1,down,model_extrapolation,unvalidated_model_extrapolation,65.30098,7.449846,0.159642,0.089706,-0.683855,0.633424,0,fedbatch_state_shift,protein tyrosine phosphatase receptor type Z1,50.699282,0,0
+109,LOC100752010,down,model_extrapolation,unvalidated_model_extrapolation,65.063278,7.539239,0.163889,0.905882,0.651242,-0.649497,0,consistent_high_vs_low_producer|fedbatch_state_shift,histone H2B type 1-C/E/F/G/I,50.28637,0,0
+110,Lmnb1,down,model_extrapolation,unvalidated_model_extrapolation,63.034543,8.039812,0.21172,0.455882,-0.056578,-0.85088,0,proliferation_module,lamin B1,47.276512,0,0
+111,Fry,down,model_extrapolation,unvalidated_model_extrapolation,62.742738,7.775273,0.186833,0.088235,-0.688828,0.378769,0,fedbatch_state_shift,FRY microtubule binding protein,47.503203,0,0
+112,Gnat1,down,model_extrapolation,unvalidated_model_extrapolation,61.522354,7.018235,0.186693,0.082353,-0.696255,0.485062,0,fedbatch_state_shift,G protein subunit alpha transducin 1,47.766614,0,0
+113,Trip13,down,model_extrapolation,unvalidated_model_extrapolation,61.469364,8.395158,0.218589,0.519118,0.039821,-0.876758,0,proliferation_module,thyroid hormone receptor interactor 13,45.014853,0,0
+114,Ccdc136,down,model_extrapolation,unvalidated_model_extrapolation,60.389246,8.085493,0.207332,0.127941,-0.565986,0.62878,0,fedbatch_state_shift,coiled-coil domain containing 136,44.54168,0,0
+115,Notch3,down,model_extrapolation,unvalidated_model_extrapolation,59.577537,7.764002,0.198405,0.197059,-0.455883,0.542071,0,fedbatch_state_shift,notch receptor 3,44.360093,0,0
+116,Tmpo,down,model_extrapolation,unvalidated_model_extrapolation,59.556408,8.169329,0.218812,0.697059,0.287993,-0.885878,0,proliferation_module,thymopoietin,43.544523,0,0
+117,Fn1,down,model_extrapolation,unvalidated_model_extrapolation,59.427939,7.439848,0.20462,0.15,-0.514981,0.736677,0,fedbatch_state_shift,fibronectin 1,44.845836,0,0
+118,Rnf19a,down,model_extrapolation,unvalidated_model_extrapolation,59.295109,8.471267,0.207179,0.141176,-0.534988,0.533468,0,consistent_high_vs_low_producer,"ring finger protein 19A, RBR E3 ubiquitin protein ligase",42.691425,0,0
+119,Cnksr2,down,model_extrapolation,unvalidated_model_extrapolation,59.278955,7.47184,0.195244,0.101471,-0.644971,0.624689,0,fedbatch_state_shift,connector enhancer of kinase suppressor of Ras 2,44.634148,0,0
+120,Chd5,down,model_extrapolation,unvalidated_model_extrapolation,58.603972,9.965186,0.238094,0.186765,-0.467973,0.583058,0,fedbatch_state_shift,chromodomain helicase DNA binding protein 5,39.072209,0,0
+121,Chtf18,down,model_extrapolation,unvalidated_model_extrapolation,57.721851,7.248793,0.24947,0.573529,0.102214,-0.848193,0,proliferation_module,chromosome transmission fidelity factor 18,43.514217,0,0
+122,Actn3,down,model_extrapolation,unvalidated_model_extrapolation,56.850097,7.650852,0.231604,0.147059,-0.520315,0.508834,0,fedbatch_state_shift,actinin alpha 3,41.854427,0,0
+123,Icam5,down,model_extrapolation,unvalidated_model_extrapolation,56.505559,9.339796,0.23053,0.198529,-0.455642,0.663449,0,fedbatch_state_shift,intercellular adhesion molecule 5,38.199559,0,0
+124,Ssc5d,down,model_extrapolation,unvalidated_model_extrapolation,56.118489,8.185323,0.242883,0.170588,-0.495421,0.769873,0,fedbatch_state_shift,scavenger receptor cysteine rich family member with 5 domains,40.075255,0,0
+125,Ung,down,model_extrapolation,unvalidated_model_extrapolation,55.725743,8.046777,0.246194,0.695588,0.283874,-0.860585,0,proliferation_module,uracil DNA glycosylase,39.954061,0,0
+126,Serpine1,down,model_extrapolation,unvalidated_model_extrapolation,54.808025,7.650291,0.239852,0.079412,-0.699364,0.719236,0,fedbatch_state_shift,serpin family E member 1,39.813455,0,0
+127,Ptdss1,down,model_extrapolation,unvalidated_model_extrapolation,54.725844,8.695852,0.244394,0.538235,0.050821,-0.631297,0,consistent_high_vs_low_producer,phosphatidylserine synthase 1,37.681975,0,0
+128,Mcm2,down,model_extrapolation,unvalidated_model_extrapolation,54.697679,7.366261,0.252137,0.670588,0.243825,-0.893436,0,proliferation_module,minichromosome maintenance complex component 2,40.259808,0,0
+129,Ywhaz,down,model_extrapolation,unvalidated_model_extrapolation,54.667389,9.050409,0.256902,0.622059,0.191508,-0.938957,0,consistent_high_vs_low_producer|proliferation_module,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein zeta,36.928587,0,0
+130,Tmsb10,down,model_extrapolation,unvalidated_model_extrapolation,54.607242,9.173715,0.255668,0.464706,-0.050288,-0.856836,0,proliferation_module,thymosin beta 10,36.626761,0,0
+131,Emp3,down,model_extrapolation,unvalidated_model_extrapolation,54.581683,8.634182,0.246892,0.667647,0.240068,-0.847965,0,proliferation_module,epithelial membrane protein 3 (MAM blood group),37.658686,0,0
+132,Anln,down,model_extrapolation,unvalidated_model_extrapolation,54.579136,8.335426,0.254928,0.629412,0.200911,-0.894234,0,proliferation_module,anillin actin binding protein,38.241702,0,0
+133,Plcd3,down,model_extrapolation,unvalidated_model_extrapolation,54.546421,7.211735,0.235474,0.091176,-0.679848,0.537395,0,fedbatch_state_shift,phospholipase C delta 3,40.41142,0,0
+134,Mtss2,down,model_extrapolation,unvalidated_model_extrapolation,54.265044,7.582518,0.235114,0.183824,-0.478301,0.548176,0,fedbatch_state_shift,MTSS I-BAR domain containing 2,39.40331,0,0
+135,Cpsf6,down,model_extrapolation,unvalidated_model_extrapolation,54.251096,8.55243,0.261064,0.563235,0.08061,-0.893292,0,proliferation_module,cleavage and polyadenylation specific factor 6,37.488333,0,0
+136,Tfdp1,down,model_extrapolation,unvalidated_model_extrapolation,54.010727,9.228929,0.255646,0.633824,0.20452,-0.861894,0,proliferation_module,transcription factor Dp-1,35.922027,0,0
+137,LOC100753603,down,model_extrapolation,unvalidated_model_extrapolation,53.979583,9.119659,0.252482,0.619118,0.17725,-0.851272,0,proliferation_module,14-3-3 protein epsilon,36.105051,0,0
+138,Pycr1,down,model_extrapolation,unvalidated_model_extrapolation,53.938283,7.738127,0.241732,0.169118,-0.497159,0.620676,0,fedbatch_state_shift,pyrroline-5-carboxylate reductase 1,38.771555,0,0
+139,LOC100762374,down,model_extrapolation,unvalidated_model_extrapolation,53.74503,9.0628,0.249052,0.533824,0.046643,-0.603067,0,consistent_high_vs_low_producer,cytochrome b-c1 complex subunit 7,35.981941,0,0
+140,Ccnf,down,model_extrapolation,unvalidated_model_extrapolation,53.497234,8.769221,0.251838,0.766176,0.407755,-0.884308,0,proliferation_module,cyclin F,36.30956,0,0
+141,Snrpa1,down,model_extrapolation,unvalidated_model_extrapolation,53.419154,9.458058,0.260767,0.461765,-0.053607,-0.864236,0,proliferation_module,small nuclear ribonucleoprotein polypeptide A',34.881359,0,0
+142,Sack1d,down,model_extrapolation,unvalidated_model_extrapolation,53.355408,7.973381,0.254872,0.686765,0.268154,-0.887959,0,proliferation_module,scaffolding CK1 anchoring protein D,37.727582,0,0
+143,Stim1,down,model_extrapolation,unvalidated_model_extrapolation,53.179758,8.237986,0.248519,0.222059,-0.42649,0.85144,0,proliferation_module,stromal interaction molecule 1,37.033304,0,0
+144,Cacna1g,down,model_extrapolation,unvalidated_model_extrapolation,53.165108,8.513818,0.247117,0.135294,-0.546193,0.740512,0,consistent_high_vs_low_producer|fedbatch_state_shift,calcium voltage-gated channel subunit alpha1 G,36.478024,0,0
+145,Ywhaq,down,model_extrapolation,unvalidated_model_extrapolation,53.09167,9.097939,0.25531,0.673529,0.247212,-0.896243,0,proliferation_module,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein theta,35.259711,0,0
+146,Calm2,down,model_extrapolation,unvalidated_model_extrapolation,52.303151,9.175182,0.263927,0.610294,0.161323,-0.910228,0,proliferation_module,calmodulin 2,34.319793,0,0
+147,Hmgb1,down,model_extrapolation,unvalidated_model_extrapolation,51.997925,9.038014,0.263125,0.654412,0.229733,-0.862909,0,proliferation_module,high mobility group box 1,34.283418,0,0
+148,Tuba1c,down,model_extrapolation,unvalidated_model_extrapolation,51.836787,8.568165,0.285159,0.597059,0.137514,-0.851759,0,proliferation_module,"tubulin, alpha 1C",35.043184,0,0
+149,Prc1,down,model_extrapolation,unvalidated_model_extrapolation,51.179308,8.215821,0.264273,0.639706,0.21478,-0.90971,0,proliferation_module,protein regulator of cytokinesis 1,35.076298,0,0
+150,Plk1,down,model_extrapolation,unvalidated_model_extrapolation,51.060524,7.737177,0.260303,0.733824,0.356925,-0.877552,0,proliferation_module,polo like kinase 1,35.895657,0,0
+151,Ppp2r1b,down,model_extrapolation,unvalidated_model_extrapolation,50.343193,9.833853,0.283541,0.635294,0.207877,-0.850715,0,proliferation_module,protein phosphatase 2 scaffold subunit Abeta,31.068841,0,0
+152,Phykpl,down,model_extrapolation,unvalidated_model_extrapolation,49.709726,8.784096,0.294791,0.657353,0.234826,-0.903548,0,proliferation_module,5-phosphohydroxy-L-lysine phospho-lyase,32.492897,0,0
+153,Mcm3,down,model_extrapolation,unvalidated_model_extrapolation,49.675831,8.73357,0.288561,0.776471,0.425141,-0.884411,0,proliferation_module,minichromosome maintenance complex component 3,32.558034,0,0
+154,Klf8,down,model_extrapolation,unvalidated_model_extrapolation,49.105751,8.558447,0.276187,0.116176,-0.597446,0.719797,0,fedbatch_state_shift,KLF transcription factor 8,32.331195,0,0
+155,Ywhah,down,model_extrapolation,unvalidated_model_extrapolation,48.953551,8.645297,0.285836,0.598529,0.139822,-0.869563,0,proliferation_module,tyrosine 3-monooxygenase/tryptophan 5-monooxygenase activation protein eta,32.008769,0,0
+156,Tagln2,down,model_extrapolation,unvalidated_model_extrapolation,48.900242,8.482066,0.292142,0.679412,0.251313,-0.873885,0,proliferation_module,transgelin 2,32.275392,0,0
+157,Samd12,down,model_extrapolation,unvalidated_model_extrapolation,48.875624,8.114438,0.27795,0.142647,-0.533975,0.675241,0,consistent_high_vs_low_producer,sterile alpha motif domain containing 12,32.971325,0,0
+158,Ckap2,down,model_extrapolation,unvalidated_model_extrapolation,48.440854,9.425141,0.289293,0.569118,0.093216,-0.870467,0,proliferation_module,cytoskeleton associated protein 2,29.967577,0,0
+159,Khdrbs1,down,model_extrapolation,unvalidated_model_extrapolation,48.401922,9.492342,0.290299,0.651471,0.226102,-0.854279,0,proliferation_module,"KH RNA binding domain containing, signal transduction associated 1",29.796933,0,0
+160,Kpna2,down,model_extrapolation,unvalidated_model_extrapolation,48.356506,9.135011,0.294325,0.722059,0.344168,-0.932118,0,proliferation_module,karyopherin subunit alpha 2,30.451884,0,0
+161,Il4r,down,model_extrapolation,unvalidated_model_extrapolation,48.208048,8.599795,0.291148,0.229412,-0.420194,0.858438,0,proliferation_module,interleukin 4 receptor,31.35245,0,0
+162,Rab11b,down,model_extrapolation,unvalidated_model_extrapolation,48.104077,8.913218,0.294028,0.625,0.1933,-0.904111,0,proliferation_module,"RAB11B, member RAS oncogene family",30.634171,0,0
+163,Ppil1,down,model_extrapolation,unvalidated_model_extrapolation,48.031653,9.306591,0.296225,0.605882,0.152508,-0.872792,0,proliferation_module,peptidylprolyl isomerase like 1,29.790735,0,0
+164,Dut,down,model_extrapolation,unvalidated_model_extrapolation,47.765069,8.917734,0.291223,0.591176,0.119476,-0.871011,0,proliferation_module,deoxyuridine triphosphatase,30.28631,0,0
+165,Pparg,down,model_extrapolation,unvalidated_model_extrapolation,47.706756,9.00027,0.28708,0.502941,0.003913,-0.860837,0,proliferation_module,peroxisome proliferator activated receptor gamma,30.066226,0,0
+166,Gcc1,down,model_extrapolation,unvalidated_model_extrapolation,47.686015,8.350186,0.292007,0.291176,-0.30751,0.901545,0,proliferation_module,GRIP and coiled-coil domain containing 1,31.31965,0,0
+167,Cks2,down,model_extrapolation,unvalidated_model_extrapolation,47.485628,8.618467,0.292538,0.675,0.247538,-0.868394,0,proliferation_module,CDC28 protein kinase regulatory subunit 2,30.593433,0,0
+168,Tuba1b,down,model_extrapolation,unvalidated_model_extrapolation,47.35826,9.929727,0.296177,0.7,0.2886,-0.932577,0,proliferation_module,"tubulin, alpha 1B",27.895995,0,0
+169,Mcm5,down,model_extrapolation,unvalidated_model_extrapolation,47.075546,8.544113,0.287127,0.720588,0.341653,-0.871641,0,proliferation_module,minichromosome maintenance complex component 5,30.329084,0,0
+170,Rbbp4,down,model_extrapolation,unvalidated_model_extrapolation,46.984493,9.281285,0.298336,0.648529,0.224457,-0.887136,0,proliferation_module,"RB binding protein 4, chromatin remodeling factor",28.793175,0,0
+171,Mcm6,down,model_extrapolation,unvalidated_model_extrapolation,46.819803,8.244784,0.292915,0.614706,0.16637,-0.918954,0,proliferation_module,minichromosome maintenance complex component 6,30.660028,0,0
+172,Mterf3,down,model_extrapolation,unvalidated_model_extrapolation,46.427423,9.027038,0.311178,0.530882,0.045812,-0.644513,0,consistent_high_vs_low_producer,mitochondrial transcription termination factor 3,28.734428,0,0
+173,Kif2c,down,model_extrapolation,unvalidated_model_extrapolation,44.495048,8.831582,0.327497,0.45,-0.07061,-0.847586,0,proliferation_module,kinesin family member 2C,27.185147,0,0
+174,Pcna,down,model_extrapolation,unvalidated_model_extrapolation,44.051609,9.101966,0.326346,0.638235,0.212612,-0.911264,0,proliferation_module,proliferating cell nuclear antigen,26.211755,0,0
+175,Cdca3,down,model_extrapolation,unvalidated_model_extrapolation,42.96322,9.348348,0.329447,0.558824,0.074526,-0.864679,0,proliferation_module,cell division cycle associated 3,24.640458,0,0
+176,Ccnb1,down,model_extrapolation,unvalidated_model_extrapolation,42.603414,8.791366,0.332958,0.820588,0.485989,-0.887799,0,proliferation_module,cyclin B1,25.372336,0,0
+177,Med30,down,model_extrapolation,unvalidated_model_extrapolation,41.327738,9.57569,0.353477,0.311765,-0.273625,-0.674399,0,consistent_high_vs_low_producer,mediator complex subunit 30,22.559385,0,0

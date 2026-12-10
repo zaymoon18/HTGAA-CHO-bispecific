@@ -1,0 +1,45 @@
+{
+  "question": "Do measured knockout effects propagate through the CHO co-expression network to genes held out of the fold?",
+  "representation": "neighbour-aggregated measured knockout effects; computable for any gene with expression data",
+  "leakage_control": "the held-out gene and every other gene in its fold are removed from the neighbour pool",
+  "by_k": {
+    "10": {
+      "spearman": 0.09321394058069618,
+      "p_value": 0.21851294027506127,
+      "precision_at_10": 0.0,
+      "myc_rank_out_of_fold": 137,
+      "n_genes": 176
+    },
+    "25": {
+      "spearman": 0.2028883427350698,
+      "p_value": 0.0069217684875029165,
+      "precision_at_10": 0.1,
+      "myc_rank_out_of_fold": 107,
+      "n_genes": 176
+    },
+    "50": {
+      "spearman": 0.19010875474052685,
+      "p_value": 0.011497702264380788,
+      "precision_at_10": 0.0,
+      "myc_rank_out_of_fold": 127,
+      "n_genes": 176
+    },
+    "100": {
+      "spearman": 0.15836782455873177,
+      "p_value": 0.035792009399254546,
+      "precision_at_10": 0.1,
+      "myc_rank_out_of_fold": 127,
+      "n_genes": 176
+    }
+  },
+  "best_k": 25,
+  "best": {
+    "spearman": 0.2028883427350698,
+    "p_value": 0.0069217684875029165,
+    "precision_at_10": 0.1,
+    "myc_rank_out_of_fold": 107,
+    "n_genes": 176
+  },
+  "observational_baseline_spearman": 0.01200356650133429,
+  "redesign_supported": true
+}
